@@ -1,0 +1,21 @@
+Design Name: rv32i_soc_top
+Run Directory: /openlane/designs/rv32i_soc_top/runs/run_p5_5
+----------------------------------------
+
+Magic DRC Summary:
+Source: /openlane/designs/rv32i_soc_top/runs/run_p5_5/reports/signoff/drc.rpt
+Violation Message "Metal3 > 3um spacing to unrelated m3 < 0.4um (met3.3d) "found 26 Times.
+Violation Message "All nwells must contain metal-connected N+ taps (nwell.4) "found 741 Times.
+Total Magic DRC violations is 767
+----------------------------------------
+
+LVS Summary:
+Source: /openlane/designs/rv32i_soc_top/runs/run_p5_5/logs/signoff/42-rv32i_soc_top.lef.lvs.log
+Number of nets: 13969                      |Number of nets: 13969                      
+Design is LVS clean.
+----------------------------------------
+
+Antenna Summary:
+Source: /openlane/designs/rv32i_soc_top/runs/run_p5_5/logs/signoff/44-arc.log
+Pin violations: 11
+Net violations: 11

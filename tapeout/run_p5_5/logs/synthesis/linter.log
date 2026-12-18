@@ -1,0 +1,105 @@
+%Warning-PINCONNECTEMPTY: /openlane/designs/rv32i_soc_top/rtl/wb_sram_adapter.v:40:10: Cell pin connected by name with empty reference: 'dout1'
+   40 |         .dout1()
+      |          ^~~~~
+                          ... For warning description see https://verilator.org/warn/PINCONNECTEMPTY?v=5.009
+                          ... Use "/* verilator lint_off PINCONNECTEMPTY */" and lint_on around source to disable this message.
+%Warning-UNUSEDSIGNAL: /openlane/designs/rv32i_soc_top/rtl/rv32i_soc_top.v:19:24: Signal is not used: 'ext_wb_dat_i'
+                                                                                : ... In instance rv32i_soc_top
+   19 |     input  wire [31:0] ext_wb_dat_i,
+      |                        ^~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /openlane/designs/rv32i_soc_top/rtl/rv32i_soc_top.v:20:24: Signal is not used: 'ext_wb_ack_i'
+                                                                                : ... In instance rv32i_soc_top
+   20 |     input  wire        ext_wb_ack_i,
+      |                        ^~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /openlane/designs/rv32i_soc_top/rtl/rv32i_soc_top.v:32:17: Bits of signal are not used: 'imem_addr'[31:10,1:0]
+                                                                                : ... In instance rv32i_soc_top
+   32 |     wire [31:0] imem_addr;
+      |                 ^~~~~~~~~
+%Warning-UNUSEDSIGNAL: /openlane/designs/rv32i_soc_top/rtl/rv32i_soc_top.v:41:17: Signal is not used: 'dmem_funct3'
+                                                                                : ... In instance rv32i_soc_top
+   41 |     wire [2:0]  dmem_funct3;
+      |                 ^~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /openlane/designs/rv32i_soc_top/rtl/rv32i_soc_top.v:42:17: Signal is not used: 'dmem_misaligned'
+                                                                                : ... In instance rv32i_soc_top
+   42 |     wire        dmem_misaligned;
+      |                 ^~~~~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /openlane/designs/rv32i_soc_top/rtl/rv32i_soc_top.v:53:17: Bits of signal are not used: 's0_adr'[31:10,1:0]
+                                                                                : ... In instance rv32i_soc_top
+   53 |     wire [31:0] s0_adr;
+      |                 ^~~~~~
+%Warning-UNUSEDSIGNAL: /openlane/designs/rv32i_soc_top/rtl/clint.v:8:24: Bits of signal are not used: 'wb_adr_i'[31:4,1:0]
+                                                                       : ... In instance rv32i_soc_top.u_clint
+    8 |     input  wire [31:0] wb_adr_i,
+      |                        ^~~~~~~~
+%Warning-UNUSEDSIGNAL: /openlane/designs/rv32i_soc_top/rtl/rv32i_core.v:147:17: Signal is not used: 'ex_alu_zero'
+                                                                              : ... In instance rv32i_soc_top.u_core
+  147 |     wire        ex_alu_zero;
+      |                 ^~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /openlane/designs/rv32i_soc_top/rtl/rv32i_core.v:252:17: Signal is not used: 'wb_csr_en'
+                                                                              : ... In instance rv32i_soc_top.u_core
+  252 |     wire        wb_csr_en;
+      |                 ^~~~~~~~~
+%Warning-UNUSEDSIGNAL: /openlane/designs/rv32i_soc_top/rtl/wb_sram_adapter.v:8:24: Bits of signal are not used: 'wb_adr_i'[31:10,1:0]
+                                                                                 : ... In instance rv32i_soc_top.u_dmem_sram
+    8 |     input  wire [31:0] wb_adr_i,
+      |                        ^~~~~~~~
+%Warning-UNUSEDSIGNAL: /openlane/designs/rv32i_soc_top/rtl/csr_file.v:21:24: Bits of signal are not used: 'trap_pc_i'[1:0]
+                                                                           : ... In instance rv32i_soc_top.u_core.u_csr_file
+   21 |     input  wire [31:0] trap_pc_i,
+      |                        ^~~~~~~~~
+%Warning-UNUSEDSIGNAL: /openlane/designs/rv32i_soc_top/rtl/csr_file.v:27:24: Signal is not used: 'ext_irq_i'
+                                                                           : ... In instance rv32i_soc_top.u_core.u_csr_file
+   27 |     input  wire        ext_irq_i,
+      |                        ^~~~~~~~~
+%Warning-UNUSEDSIGNAL: /openlane/designs/rv32i_soc_top/rtl/decoder.v:5:24: Bits of signal are not used: 'inst_i'[19:15,11:7]
+                                                                         : ... In instance rv32i_soc_top.u_core.u_decoder
+    5 |     input  wire [31:0] inst_i,
+      |                        ^~~~~~
+%Warning-UNUSEDSIGNAL: /openlane/designs/rv32i_soc_top/rtl/regfile.v:23:17: Signal is not used: 'rf'
+                                                                          : ... In instance rv32i_soc_top.u_core.u_regfile
+   23 |     wire [31:0] rf [31:1];
+      |                 ^~
+%Warning-UNUSEDSIGNAL: /openlane/designs/rv32i_soc_top/src/sram_openram_1kb_bb.v:19:24: Signal is not used: 'clk0'
+                                                                                      : ... In instance rv32i_soc_top.u_dmem_sram.u_sram.u_macro
+   19 |     input  wire        clk0,
+      |                        ^~~~
+%Warning-UNUSEDSIGNAL: /openlane/designs/rv32i_soc_top/src/sram_openram_1kb_bb.v:20:24: Signal is not used: 'csb0'
+                                                                                      : ... In instance rv32i_soc_top.u_dmem_sram.u_sram.u_macro
+   20 |     input  wire        csb0,
+      |                        ^~~~
+%Warning-UNUSEDSIGNAL: /openlane/designs/rv32i_soc_top/src/sram_openram_1kb_bb.v:21:24: Signal is not used: 'web0'
+                                                                                      : ... In instance rv32i_soc_top.u_dmem_sram.u_sram.u_macro
+   21 |     input  wire        web0,
+      |                        ^~~~
+%Warning-UNUSEDSIGNAL: /openlane/designs/rv32i_soc_top/src/sram_openram_1kb_bb.v:22:24: Signal is not used: 'wmask0'
+                                                                                      : ... In instance rv32i_soc_top.u_dmem_sram.u_sram.u_macro
+   22 |     input  wire [3:0]  wmask0,
+      |                        ^~~~~~
+%Warning-UNUSEDSIGNAL: /openlane/designs/rv32i_soc_top/src/sram_openram_1kb_bb.v:23:24: Signal is not used: 'addr0'
+                                                                                      : ... In instance rv32i_soc_top.u_dmem_sram.u_sram.u_macro
+   23 |     input  wire [7:0]  addr0,
+      |                        ^~~~~
+%Warning-UNUSEDSIGNAL: /openlane/designs/rv32i_soc_top/src/sram_openram_1kb_bb.v:24:24: Signal is not used: 'din0'
+                                                                                      : ... In instance rv32i_soc_top.u_dmem_sram.u_sram.u_macro
+   24 |     input  wire [31:0] din0,
+      |                        ^~~~
+%Warning-UNDRIVEN: /openlane/designs/rv32i_soc_top/src/sram_openram_1kb_bb.v:25:24: Signal is not driven: 'dout0'
+                                                                                  : ... In instance rv32i_soc_top.u_dmem_sram.u_sram.u_macro
+   25 |     output wire [31:0] dout0,
+      |                        ^~~~~
+%Warning-UNUSEDSIGNAL: /openlane/designs/rv32i_soc_top/src/sram_openram_1kb_bb.v:28:24: Signal is not used: 'clk1'
+                                                                                      : ... In instance rv32i_soc_top.u_dmem_sram.u_sram.u_macro
+   28 |     input  wire        clk1,
+      |                        ^~~~
+%Warning-UNUSEDSIGNAL: /openlane/designs/rv32i_soc_top/src/sram_openram_1kb_bb.v:29:24: Signal is not used: 'csb1'
+                                                                                      : ... In instance rv32i_soc_top.u_dmem_sram.u_sram.u_macro
+   29 |     input  wire        csb1,
+      |                        ^~~~
+%Warning-UNUSEDSIGNAL: /openlane/designs/rv32i_soc_top/src/sram_openram_1kb_bb.v:30:24: Signal is not used: 'addr1'
+                                                                                      : ... In instance rv32i_soc_top.u_dmem_sram.u_sram.u_macro
+   30 |     input  wire [7:0]  addr1,
+      |                        ^~~~~
+%Warning-UNDRIVEN: /openlane/designs/rv32i_soc_top/src/sram_openram_1kb_bb.v:31:24: Signal is not driven: 'dout1'
+                                                                                  : ... In instance rv32i_soc_top.u_dmem_sram.u_sram.u_macro
+   31 |     output wire [31:0] dout1
+      |                        ^~~~~

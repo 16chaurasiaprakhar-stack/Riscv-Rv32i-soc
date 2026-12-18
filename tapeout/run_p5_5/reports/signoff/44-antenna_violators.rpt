@@ -1,0 +1,11 @@
+Partial/Required:  2.20, Required:    400.0, Partial:   880.27, Net: net409, Pin: _11773_/A, Layer: met1
+Partial/Required:  1.61, Required:    400.0, Partial:   642.89, Net: _03797_, Pin: _18495_/A0, Layer: met1
+Partial/Required:  1.54, Required:    400.0, Partial:   615.15, Net: _06720_, Pin: _15914_/A, Layer: met1
+Partial/Required:  1.44, Required:    400.0, Partial:   577.81, Net: _06511_, Pin: _15837_/A, Layer: met1
+Partial/Required:  1.41, Required:    400.0, Partial:   563.33, Net: u_core.imem_addr_o\[20\], Pin: _18024_/A, Layer: met1
+Partial/Required:  1.37, Required:    400.0, Partial:   548.97, Net: net338, Pin: _12588_/A1, Layer: met1
+Partial/Required:  1.28, Required:    400.0, Partial:   513.39, Net: net321, Pin: _12605_/A1, Layer: met1
+Partial/Required:  1.15, Required:    400.0, Partial:   459.67, Net: u_core.mem_next_pc\[2\], Pin: _12745_/A, Layer: met1
+Partial/Required:  1.10, Required:    400.0, Partial:   440.36, Net: _04011_, Pin: _19051_/B1, Layer: met1
+Partial/Required:  1.09, Required:    400.0, Partial:    435.0, Net: net38, Pin: _18545_/A0, Layer: met1
+Partial/Required:  1.05, Required:    400.0, Partial:   420.85, Net: u_dmem_sram.dout0\[24\], Pin: wire318/A, Layer: met1

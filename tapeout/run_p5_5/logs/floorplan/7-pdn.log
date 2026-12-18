@@ -1,0 +1,61 @@
+OpenROAD 41a51eaf4ca2171c92ff38afb91eb37bbd3f36da 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO]: Reading ODB at '/openlane/designs/rv32i_soc_top/runs/run_p5_5/tmp/floorplan/6-tapcell.odb'…
+define_corners Typical
+read_liberty -corner Typical /openlane/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_liberty -corner Typical /openlane/pdks/sky130A/libs.ref/sky130_sram_macros/lib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib
+Using 1e-12 for capacitance...
+Using 1e+03 for resistance...
+Using 1e-09 for time...
+Using 1e+00 for voltage...
+Using 1e-03 for current...
+Using 1e-09 for power...
+Using 1e-06 for distance...
+Reading design constraints file at '/openlane/designs/rv32i_soc_top/runs/run_p5_5/tmp/floorplan/3-initial_fp.sdc'…
+[INFO PDN-0001] Inserting grid: stdcell_grid
+[INFO PDN-0001] Inserting grid: macro - u_dmem_sram.u_sram.u_macro
+[INFO PDN-0001] Inserting grid: macro - u_imem_sram.u_macro
+[WARNING PSM-0016] Voltage pad location (VSRC) file not specified, defaulting pad location to checkerboard pattern on core area.
+[WARNING PSM-0017] X direction bump pitch is not specified, defaulting to 140um.
+[WARNING PSM-0018] Y direction bump pitch is not specified, defaulting to 140um.
+[WARNING PSM-0019] Voltage on net vccd1 is not explicitly set.
+[WARNING PSM-0022] Using voltage 1.800V for VDD network.
+[WARNING PSM-0065] VSRC location not specified, using default checkerboard pattern with one VDD every size bumps in x-direction and one in two bumps in the y-direction
+[INFO PSM-0076] Setting metal node density to be standard cell height times 5.
+[WARNING PSM-0030] VSRC location at (100.100um, 109.680um) and size 10.000um, is not located on an existing power stripe node. Moving to closest node at (36.560um, 38.410um).
+[WARNING PSM-0030] VSRC location at (940.100um, 109.680um) and size 10.000um, is not located on an existing power stripe node. Moving to closest node at (958.160um, 38.410um).
+[WARNING PSM-0030] VSRC location at (380.100um, 249.680um) and size 10.000um, is not located on an existing power stripe node. Moving to closest node at (343.760um, 191.590um).
+[WARNING PSM-0030] VSRC location at (1220.100um, 249.680um) and size 10.000um, is not located on an existing power stripe node. Moving to closest node at (1265.360um, 191.590um).
+[WARNING PSM-0030] VSRC location at (660.100um, 389.680um) and size 10.000um, is not located on an existing power stripe node. Moving to closest node at (650.960um, 344.770um).
+[WARNING PSM-0030] VSRC location at (100.100um, 529.680um) and size 10.000um, is not located on an existing power stripe node. Moving to closest node at (70.630um, 497.950um).
+[WARNING PSM-0030] VSRC location at (940.100um, 529.680um) and size 10.000um, is not located on an existing power stripe node. Moving to closest node at (1015.110um, 497.950um).
+[WARNING PSM-0030] VSRC location at (380.100um, 669.680um) and size 10.000um, is not located on an existing power stripe node. Moving to closest node at (304.890um, 651.130um).
+[WARNING PSM-0030] VSRC location at (1220.100um, 669.680um) and size 10.000um, is not located on an existing power stripe node. Moving to closest node at (1249.370um, 651.130um).
+[WARNING PSM-0030] VSRC location at (660.100um, 809.680um) and size 10.000um, is not located on an existing power stripe node. Moving to closest node at (650.960um, 804.310um).
+[INFO PSM-0031] Number of PDN nodes on net vccd1 = 17911.
+[INFO PSM-0064] Number of voltage sources = 10.
+[INFO PSM-0040] All PDN stripes on net vccd1 are connected.
+[WARNING PSM-0016] Voltage pad location (VSRC) file not specified, defaulting pad location to checkerboard pattern on core area.
+[WARNING PSM-0017] X direction bump pitch is not specified, defaulting to 140um.
+[WARNING PSM-0018] Y direction bump pitch is not specified, defaulting to 140um.
+[WARNING PSM-0019] Voltage on net vssd1 is not explicitly set.
+[WARNING PSM-0021] Using voltage 0.000V for ground network.
+[WARNING PSM-0065] VSRC location not specified, using default checkerboard pattern with one VDD every size bumps in x-direction and one in two bumps in the y-direction
+[INFO PSM-0076] Setting metal node density to be standard cell height times 5.
+[WARNING PSM-0030] VSRC location at (100.100um, 109.680um) and size 10.000um, is not located on an existing power stripe node. Moving to closest node at (39.860um, 41.710um).
+[WARNING PSM-0030] VSRC location at (940.100um, 109.680um) and size 10.000um, is not located on an existing power stripe node. Moving to closest node at (961.460um, 41.710um).
+[WARNING PSM-0030] VSRC location at (380.100um, 249.680um) and size 10.000um, is not located on an existing power stripe node. Moving to closest node at (347.060um, 194.890um).
+[WARNING PSM-0030] VSRC location at (1220.100um, 249.680um) and size 10.000um, is not located on an existing power stripe node. Moving to closest node at (1268.660um, 194.890um).
+[WARNING PSM-0030] VSRC location at (660.100um, 389.680um) and size 10.000um, is not located on an existing power stripe node. Moving to closest node at (654.260um, 348.070um).
+[WARNING PSM-0030] VSRC location at (100.100um, 529.680um) and size 10.000um, is not located on an existing power stripe node. Moving to closest node at (67.230um, 501.250um).
+[WARNING PSM-0030] VSRC location at (940.100um, 529.680um) and size 10.000um, is not located on an existing power stripe node. Moving to closest node at (1015.110um, 501.250um).
+[WARNING PSM-0030] VSRC location at (380.100um, 669.680um) and size 10.000um, is not located on an existing power stripe node. Moving to closest node at (304.890um, 654.430um).
+[WARNING PSM-0030] VSRC location at (1220.100um, 669.680um) and size 10.000um, is not located on an existing power stripe node. Moving to closest node at (1252.770um, 654.430um).
+[WARNING PSM-0030] VSRC location at (660.100um, 809.680um) and size 10.000um, is not located on an existing power stripe node. Moving to closest node at (654.260um, 807.610um).
+[INFO PSM-0031] Number of PDN nodes on net vssd1 = 17964.
+[INFO PSM-0064] Number of voltage sources = 10.
+[INFO PSM-0040] All PDN stripes on net vssd1 are connected.
+Setting global connections for newly added cells…
+Writing OpenROAD database to '/openlane/designs/rv32i_soc_top/runs/run_p5_5/results/floorplan/rv32i_soc_top.odb'…
+Writing layout to '/openlane/designs/rv32i_soc_top/runs/run_p5_5/results/floorplan/rv32i_soc_top.def'…

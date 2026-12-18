@@ -1,0 +1,4129 @@
+OpenROAD 41a51eaf4ca2171c92ff38afb91eb37bbd3f36da 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO]: Reading ODB at '/openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/rv32i_soc_top.odb'…
+define_corners Typical
+read_liberty -corner Typical /openlane/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_liberty -corner Typical /openlane/pdks/sky130A/libs.ref/sky130_sram_macros/lib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib
+Using 1e-12 for capacitance...
+Using 1e+03 for resistance...
+Using 1e-09 for time...
+Using 1e+00 for voltage...
+Using 1e-03 for current...
+Using 1e-09 for power...
+Using 1e-06 for distance...
+Reading design constraints file at '/openlane/designs/rv32i_soc_top/runs/run_p5_5/tmp/18-rv32i_soc_top.sdc'…
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 141711, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[28\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 187111, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[2\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 673465, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[1\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 673466, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[2\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 673471, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[2\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 673492, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[2\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 708225, net ANTENNA_u_imem_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 708401, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[2\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 708492, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[16\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 708499, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[16\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 724655, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[6\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 725342, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[2\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 725898, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[0\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 726172, net ANTENNA_u_imem_sram.u_macro_din0\[0\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 726173, net ANTENNA_u_imem_sram.u_macro_din0\[3\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 726174, net ANTENNA_u_imem_sram.u_macro_din0\[4\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 726175, net ANTENNA_u_imem_sram.u_macro_din0\[6\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 726176, net ANTENNA_u_imem_sram.u_macro_din0\[7\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 726177, net ANTENNA_u_imem_sram.u_macro_din0\[8\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 726181, net ANTENNA_u_imem_sram.u_macro_din0\[11\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 726182, net ANTENNA_u_imem_sram.u_macro_din0\[13\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 727415, net ANTENNA_u_imem_sram.u_macro_din0\[22\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 727711, net ANTENNA_u_imem_sram.u_macro_din0\[22\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 730125, net ANTENNA_u_imem_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 730147, net ANTENNA_u_imem_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 730392, net ANTENNA_u_imem_sram.u_macro_din0\[22\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 732447, net ANTENNA_u_imem_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 736320, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[0\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 736323, instance ANTENNA_u_imem_sram.u_macro_din0\[0\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 736329, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[0\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 736332, net ANTENNA_u_imem_sram.u_macro_din0\[0\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 736411, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[4\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 736414, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[1\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 736415, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[3\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 736416, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[4\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 736603, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[0\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 736606, net ANTENNA_u_imem_sram.u_macro_din0\[0\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 736626, net ANTENNA_u_imem_sram.u_macro_din0\[0\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 736635, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[0\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 737116, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[10\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 737120, instance ANTENNA_u_imem_sram.u_macro_din0\[10\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 737133, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[10\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 737137, net ANTENNA_u_imem_sram.u_macro_din0\[10\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 737169, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[10\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 737400, net ANTENNA_u_imem_sram.u_macro_din0\[10\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 737410, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[10\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 737978, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[11\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 737984, instance ANTENNA_u_imem_sram.u_macro_din0\[11\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 737995, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[11\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 738001, net ANTENNA_u_imem_sram.u_macro_din0\[11\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 738049, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[11\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 738529, net ANTENNA_u_imem_sram.u_macro_din0\[11\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 738577, net ANTENNA_u_imem_sram.u_macro_din0\[11\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 738599, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[11\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 739364, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[12\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 739372, instance ANTENNA_u_imem_sram.u_macro_din0\[12\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 739381, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[12\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 739389, net ANTENNA_u_imem_sram.u_macro_din0\[12\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 739779, net ANTENNA_u_imem_sram.u_macro_din0\[12\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 739804, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[12\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 740206, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[24\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 740644, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[13\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 740652, instance ANTENNA_u_imem_sram.u_macro_din0\[13\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 740661, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[13\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 740669, net ANTENNA_u_imem_sram.u_macro_din0\[13\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 741065, net ANTENNA_u_imem_sram.u_macro_din0\[13\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 741108, net ANTENNA_u_imem_sram.u_macro_din0\[13\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 741125, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[13\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 741789, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[14\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 741796, instance ANTENNA_u_imem_sram.u_macro_din0\[14\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 741806, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[14\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 741813, net ANTENNA_u_imem_sram.u_macro_din0\[14\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 742256, net ANTENNA_u_imem_sram.u_macro_din0\[14\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 742267, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[14\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 743045, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[15\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 743054, instance ANTENNA_u_imem_sram.u_macro_din0\[15\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 743062, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[15\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 743071, net ANTENNA_u_imem_sram.u_macro_din0\[15\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 743111, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[15\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 743112, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[15\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 743480, net ANTENNA_u_imem_sram.u_macro_din0\[15\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 743506, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[15\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 744505, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[16\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 744512, instance ANTENNA_u_imem_sram.u_macro_din0\[16\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 744522, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[16\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 744529, net ANTENNA_u_imem_sram.u_macro_din0\[16\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 744568, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[16\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 744569, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[16\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 744570, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[16\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 744571, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[16\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 744572, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[16\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 744785, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[16\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 744946, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[16\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 745007, net ANTENNA_u_imem_sram.u_macro_din0\[16\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 745017, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[16\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 745972, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[17\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 745978, instance ANTENNA_u_imem_sram.u_macro_din0\[17\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 745989, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[17\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 745995, net ANTENNA_u_imem_sram.u_macro_din0\[17\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 746023, net ANTENNA_u_imem_sram.u_macro_din0\[17\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 746281, net ANTENNA_u_imem_sram.u_macro_din0\[17\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 746291, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[17\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 746991, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[18\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 747001, instance ANTENNA_u_imem_sram.u_macro_din0\[18\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 747008, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[18\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 747018, net ANTENNA_u_imem_sram.u_macro_din0\[18\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 747041, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[18\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 747256, net ANTENNA_u_imem_sram.u_macro_din0\[18\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 747275, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[18\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 750530, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[19\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 750540, instance ANTENNA_u_imem_sram.u_macro_din0\[19\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 750547, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[19\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 750557, net ANTENNA_u_imem_sram.u_macro_din0\[19\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 750591, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[19\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 750967, net ANTENNA_u_imem_sram.u_macro_din0\[19\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 750993, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[19\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 758559, net ANTENNA_u_imem_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 766092, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[1\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 766094, instance ANTENNA_u_imem_sram.u_macro_din0\[1\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 766101, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[1\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 766103, net ANTENNA_u_imem_sram.u_macro_din0\[1\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 766249, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[1\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 766501, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[1\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 766533, net ANTENNA_u_imem_sram.u_macro_din0\[1\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 766552, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[1\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 781277, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[20\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 781283, instance ANTENNA_u_imem_sram.u_macro_din0\[20\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 781294, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[20\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 781300, net ANTENNA_u_imem_sram.u_macro_din0\[20\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 781734, net ANTENNA_u_imem_sram.u_macro_din0\[20\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 781743, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[20\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 782491, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[16\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 782492, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[16\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 789502, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[21\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 789512, instance ANTENNA_u_imem_sram.u_macro_din0\[21\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 789519, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[21\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 789529, net ANTENNA_u_imem_sram.u_macro_din0\[21\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 789861, net ANTENNA_u_imem_sram.u_macro_din0\[21\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 789886, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[21\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 790028, instance ANTENNA_u_imem_sram.u_macro_din0\[22\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 790034, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[22\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 790045, net ANTENNA_u_imem_sram.u_macro_din0\[22\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 790051, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[22\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 790226, net ANTENNA_u_imem_sram.u_macro_din0\[22\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 790227, net ANTENNA_u_imem_sram.u_macro_din0\[22\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 790228, net ANTENNA_u_imem_sram.u_macro_din0\[22\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 790393, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[22\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 790410, net ANTENNA_u_imem_sram.u_macro_din0\[22\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 790568, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[23\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 790574, instance ANTENNA_u_imem_sram.u_macro_din0\[23\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 790585, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[23\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 790591, net ANTENNA_u_imem_sram.u_macro_din0\[23\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 790990, net ANTENNA_u_imem_sram.u_macro_din0\[23\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 791006, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[23\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 791152, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[24\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 791160, instance ANTENNA_u_imem_sram.u_macro_din0\[24\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 791169, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[24\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 791177, net ANTENNA_u_imem_sram.u_macro_din0\[24\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 791478, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[24\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 791525, net ANTENNA_u_imem_sram.u_macro_din0\[24\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 791544, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[24\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 791991, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[25\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 791995, instance ANTENNA_u_imem_sram.u_macro_din0\[25\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 792008, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[25\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 792012, net ANTENNA_u_imem_sram.u_macro_din0\[25\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 792041, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[25\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 792042, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[25\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 792043, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[25\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 792098, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 792311, net ANTENNA_u_imem_sram.u_macro_din0\[25\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 792319, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[25\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 792593, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[26\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 792597, instance ANTENNA_u_imem_sram.u_macro_din0\[26\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 792610, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[26\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 792614, net ANTENNA_u_imem_sram.u_macro_din0\[26\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 792645, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[27\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 793028, net ANTENNA_u_imem_sram.u_macro_din0\[26\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 793037, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[26\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 793048, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[27\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 793052, instance ANTENNA_u_imem_sram.u_macro_din0\[27\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 793065, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[27\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 793069, net ANTENNA_u_imem_sram.u_macro_din0\[27\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 793101, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[27\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 793102, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[27\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 793103, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[27\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 793211, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[27\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 793392, net ANTENNA_u_imem_sram.u_macro_din0\[27\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 793402, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[27\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 793418, instance ANTENNA_u_imem_sram.u_macro_din0\[28\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 793424, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[28\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 793435, net ANTENNA_u_imem_sram.u_macro_din0\[28\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 793441, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[28\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 793479, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[28\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 793480, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[28\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 793481, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[28\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 793641, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[28\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 793837, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[28\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 793849, net ANTENNA_u_imem_sram.u_macro_din0\[28\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 793858, instance ANTENNA_u_imem_sram.u_macro_din0\[29\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 793862, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[29\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 793875, net ANTENNA_u_imem_sram.u_macro_din0\[29\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 793879, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[29\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 793918, net ANTENNA_u_imem_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 793963, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 793975, net ANTENNA_u_imem_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 794243, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[29\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 794251, net ANTENNA_u_imem_sram.u_macro_din0\[29\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 794261, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[2\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 794263, instance ANTENNA_u_imem_sram.u_macro_din0\[2\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 794270, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[2\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 794272, net ANTENNA_u_imem_sram.u_macro_din0\[2\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 794366, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[2\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 794429, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[2\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 794446, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[2\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 794527, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[2\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 794531, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[2\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 794543, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[2\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 794577, net ANTENNA_u_imem_sram.u_macro_din0\[2\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 794595, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[2\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 794601, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 794611, instance ANTENNA_u_imem_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 794618, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 794628, net ANTENNA_u_imem_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 794655, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 794656, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 794657, net ANTENNA_u_imem_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 794658, net ANTENNA_u_imem_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 794787, net ANTENNA_u_imem_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 794790, net ANTENNA_u_imem_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 794807, net ANTENNA_u_imem_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 794808, net ANTENNA_u_imem_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 794974, net ANTENNA_u_imem_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 794977, net ANTENNA_u_imem_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 795019, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 795028, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 795029, net ANTENNA_u_imem_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 795042, net ANTENNA_u_imem_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 795065, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 795074, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[31\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 795080, instance ANTENNA_u_imem_sram.u_macro_din0\[31\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 795091, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[31\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 795097, net ANTENNA_u_imem_sram.u_macro_din0\[31\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 795499, net ANTENNA_u_imem_sram.u_macro_din0\[31\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 795517, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[31\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 795527, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[3\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 795531, instance ANTENNA_u_imem_sram.u_macro_din0\[3\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 795536, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[3\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 795540, net ANTENNA_u_imem_sram.u_macro_din0\[3\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 795831, net ANTENNA_u_imem_sram.u_macro_din0\[3\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 795834, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[3\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 795863, net ANTENNA_u_imem_sram.u_macro_din0\[3\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 795875, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[3\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 795880, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[4\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 795885, instance ANTENNA_u_imem_sram.u_macro_din0\[4\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 795889, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[4\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 795894, net ANTENNA_u_imem_sram.u_macro_din0\[4\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 796027, net ANTENNA_u_imem_sram.u_macro_din0\[4\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 796028, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[4\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 796030, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[4\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 796061, net ANTENNA_u_imem_sram.u_macro_din0\[4\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 796074, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[4\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 796280, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[5\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 796282, instance ANTENNA_u_imem_sram.u_macro_din0\[5\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 796289, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[5\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 796291, net ANTENNA_u_imem_sram.u_macro_din0\[5\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 796720, net ANTENNA_u_imem_sram.u_macro_din0\[5\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 796739, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[5\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 796745, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[6\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 796747, instance ANTENNA_u_imem_sram.u_macro_din0\[6\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 796754, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[6\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 796756, net ANTENNA_u_imem_sram.u_macro_din0\[6\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 797006, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[6\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 797009, net ANTENNA_u_imem_sram.u_macro_din0\[6\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 797050, net ANTENNA_u_imem_sram.u_macro_din0\[6\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 797057, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[6\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 797062, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[7\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 797065, instance ANTENNA_u_imem_sram.u_macro_din0\[7\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 797071, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[7\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 797074, net ANTENNA_u_imem_sram.u_macro_din0\[7\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 797537, net ANTENNA_u_imem_sram.u_macro_din0\[7\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 797596, net ANTENNA_u_imem_sram.u_macro_din0\[7\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 797616, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[7\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 797621, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[8\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 797627, instance ANTENNA_u_imem_sram.u_macro_din0\[8\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 797638, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[8\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 797644, net ANTENNA_u_imem_sram.u_macro_din0\[8\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 798078, net ANTENNA_u_imem_sram.u_macro_din0\[8\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 798188, net ANTENNA_u_imem_sram.u_macro_din0\[8\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 798201, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[8\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 798207, instance ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[9\] not found.
+[WARNING STA-0172] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 798212, instance ANTENNA_u_imem_sram.u_macro_din0\[9\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 798224, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[9\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 798229, net ANTENNA_u_imem_sram.u_macro_din0\[9\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 798740, net ANTENNA_u_imem_sram.u_macro_din0\[9\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 798758, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[9\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 919086, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[27\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 919131, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[25\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 919182, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[25\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 919243, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[16\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 919774, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[27\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 919911, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[10\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 919912, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[11\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 919913, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[16\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 919914, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[18\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 919915, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[19\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 919964, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[28\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 919965, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[28\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 920023, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[15\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 920024, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[25\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 920071, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[16\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 920072, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 920108, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[27\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 920109, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[28\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 920110, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 920162, net ANTENNA_u_dmem_sram.u_sram.u_macro_din0\[15\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 920416, net ANTENNA_u_imem_sram.u_macro_din0\[17\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 920843, net ANTENNA_u_imem_sram.u_macro_din0\[30\] not found.
+[WARNING STA-0174] /openlane/designs/rv32i_soc_top/runs/run_p5_5/results/routing/mca/process_corner_nom/rv32i_soc_top.spef line 921685, net ANTENNA_u_imem_sram.u_macro_din0\[30\] not found.
+Net: _03797_
+  Pin: ANTENNA__18495__A0/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met2
+      Partial area ratio:    3.03
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   16.55
+      Required ratio: 2952.08 (Side area) 
+      Cumulative area ratio:  131.93
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  663.60
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    0.79
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    4.15
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    0.79
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    4.15
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.05
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: _18495_/A0 (sky130_fd_sc_hd__mux2_1)
+    Layer: met2
+      Partial area ratio:    3.03
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   16.55
+      Required ratio: 2952.08 (Side area) 
+      Cumulative area ratio:  131.14
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  659.44
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:  128.11
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  642.89
+      Required ratio:  400.00 (Side area) (VIOLATED)
+      Cumulative area ratio:  128.11
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  642.89
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.36
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.59
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.23
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.23
+      Required ratio:    0.00 (Cumulative area) 
+
+
+Net: _04011_
+  Pin: _18845_/C1 (sky130_fd_sc_hd__a221o_1)
+    Layer: met2
+      Partial area ratio:    1.28
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    6.71
+      Required ratio: 3379.04 (Side area) 
+      Cumulative area ratio:   91.22
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  463.83
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.09
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.21
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.12
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA__18845__C1/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met2
+      Partial area ratio:    1.28
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    6.71
+      Required ratio: 3379.04 (Side area) 
+      Cumulative area ratio:   92.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  467.98
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    0.79
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    4.15
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    0.79
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    4.15
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.05
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: _19051_/B1 (sky130_fd_sc_hd__a21o_1)
+    Layer: met2
+      Partial area ratio:    1.28
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    6.71
+      Required ratio: 3379.04 (Side area) 
+      Cumulative area ratio:   91.22
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  463.83
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:   86.73
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  440.36
+      Required ratio:  400.00 (Side area) (VIOLATED)
+      Cumulative area ratio:   86.73
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  440.36
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.27
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.39
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.12
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA__19051__B1/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met2
+      Partial area ratio:    1.28
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    6.71
+      Required ratio: 3379.04 (Side area) 
+      Cumulative area ratio:   91.22
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  463.83
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.05
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: _18964_/A1 (sky130_fd_sc_hd__mux2_1)
+    Layer: met2
+      Partial area ratio:    1.28
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    6.71
+      Required ratio: 3379.04 (Side area) 
+      Cumulative area ratio:    4.49
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   23.47
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    3.21
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   16.75
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    3.21
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   16.75
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.08
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.31
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.23
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.23
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA__18964__A1/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met2
+      Partial area ratio:    1.28
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    6.71
+      Required ratio: 3379.04 (Side area) 
+      Cumulative area ratio:    4.49
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   23.47
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    3.21
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   16.75
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    3.21
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   16.75
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.08
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.15
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+
+Net: _06511_
+  Pin: ANTENNA__11103__B1/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met1
+      Partial area ratio:   19.23
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   96.99
+      Required ratio: 2952.08 (Side area) 
+      Cumulative area ratio:   19.23
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   96.99
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:    3.92
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   19.82
+      Required ratio: 3473.72 (Side area) 
+      Cumulative area ratio:   23.15
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  116.82
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met3
+      Partial area ratio:    1.67
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    8.97
+      Required ratio: 3995.36 (Side area) 
+      Cumulative area ratio:   20.90
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  105.97
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.05
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.11
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.13
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: _11103_/B1 (sky130_fd_sc_hd__o221a_4)
+    Layer: met1
+      Partial area ratio:   19.23
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   96.99
+      Required ratio: 2952.08 (Side area) 
+      Cumulative area ratio:   19.23
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   96.99
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:    3.92
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   19.82
+      Required ratio: 3473.72 (Side area) 
+      Cumulative area ratio:   23.15
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  116.82
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met3
+      Partial area ratio:    1.67
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    8.97
+      Required ratio: 3995.36 (Side area) 
+      Cumulative area ratio:   20.90
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  105.97
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.05
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.11
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.06
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.06
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA__11100__B1/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met2
+      Partial area ratio:    3.92
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   19.82
+      Required ratio: 3473.72 (Side area) 
+      Cumulative area ratio:    4.86
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   24.72
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    0.93
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    4.90
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    0.93
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    4.90
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.05
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: _11100_/B1 (sky130_fd_sc_hd__o221a_4)
+    Layer: met2
+      Partial area ratio:    3.92
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   19.82
+      Required ratio: 3473.72 (Side area) 
+      Cumulative area ratio:    3.92
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   19.82
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.05
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.10
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.06
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.06
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA__11687__A/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met2
+      Partial area ratio:    3.92
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   19.82
+      Required ratio: 3473.72 (Side area) 
+      Cumulative area ratio:    5.59
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   28.78
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    1.67
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    8.96
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    1.67
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    8.96
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.02
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.09
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: _11687_/A (sky130_fd_sc_hd__inv_2)
+    Layer: met2
+      Partial area ratio:    3.92
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   19.82
+      Required ratio: 3473.72 (Side area) 
+      Cumulative area ratio:    5.59
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   28.78
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    1.67
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    8.96
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    1.67
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    8.96
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.02
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.08
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.06
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.06
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: _15837_/A (sky130_fd_sc_hd__clkbuf_4)
+    Layer: met1
+      Partial area ratio:  114.92
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  577.81
+      Required ratio:  400.00 (Side area) (VIOLATED)
+      Cumulative area ratio:  114.92
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  577.81
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met3
+      Partial area ratio:    1.67
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    8.97
+      Required ratio: 3995.36 (Side area) 
+      Cumulative area ratio:  116.58
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  586.79
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.36
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.21
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.35
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.14
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.14
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA__15462__A/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met3
+      Partial area ratio:    1.67
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    8.97
+      Required ratio: 3995.36 (Side area) 
+      Cumulative area ratio:    4.96
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   25.75
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:    3.29
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   16.77
+      Required ratio: 3121.64 (Side area) 
+      Cumulative area ratio:    3.29
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   16.77
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.02
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.14
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.05
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: _15462_/A (sky130_fd_sc_hd__buf_4)
+    Layer: met3
+      Partial area ratio:    1.67
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    8.97
+      Required ratio: 3995.36 (Side area) 
+      Cumulative area ratio:    5.30
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   27.84
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:    3.29
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   16.77
+      Required ratio: 3121.64 (Side area) 
+      Cumulative area ratio:    3.63
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   18.87
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    0.34
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    2.09
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    0.34
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    2.09
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.02
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.23
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.09
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.21
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.12
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: _16622_/A (sky130_fd_sc_hd__buf_2)
+    Layer: met3
+      Partial area ratio:    1.67
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    8.97
+      Required ratio: 3995.36 (Side area) 
+      Cumulative area ratio:    6.55
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   34.19
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:    3.29
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   16.77
+      Required ratio: 3121.64 (Side area) 
+      Cumulative area ratio:    4.88
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   25.22
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    1.59
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    8.44
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    1.59
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    8.44
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.02
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.24
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.04
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.22
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.18
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.18
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA__16622__A/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met3
+      Partial area ratio:    1.67
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    8.97
+      Required ratio: 3995.36 (Side area) 
+      Cumulative area ratio:    6.55
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   34.19
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:    3.29
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   16.77
+      Required ratio: 3121.64 (Side area) 
+      Cumulative area ratio:    4.88
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   25.22
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    1.59
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    8.44
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    1.59
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    8.44
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.02
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.13
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.04
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.10
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA__16548__A1/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met3
+      Partial area ratio:    1.67
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    8.97
+      Required ratio: 3995.36 (Side area) 
+      Cumulative area ratio:    6.23
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   32.67
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:    3.29
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   16.77
+      Required ratio: 3121.64 (Side area) 
+      Cumulative area ratio:    4.57
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   23.69
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    1.28
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    6.92
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    1.28
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    6.92
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.02
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.13
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.04
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.11
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: _16548_/A1 (sky130_fd_sc_hd__mux2_1)
+    Layer: met3
+      Partial area ratio:    1.67
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    8.97
+      Required ratio: 3995.36 (Side area) 
+      Cumulative area ratio:    6.23
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   32.67
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:    3.29
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   16.77
+      Required ratio: 3121.64 (Side area) 
+      Cumulative area ratio:    4.57
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   23.69
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    1.28
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    6.92
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    1.28
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    6.92
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.02
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.29
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.04
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.27
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.23
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.23
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA__15837__A/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met3
+      Partial area ratio:    1.67
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    8.97
+      Required ratio: 3995.36 (Side area) 
+      Cumulative area ratio:    2.01
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   10.91
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    0.34
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    1.93
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    0.34
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    1.93
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.13
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.05
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+
+Net: _06720_
+  Pin: ANTENNA__11309__B1/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met3
+      Partial area ratio:    2.20
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   12.01
+      Required ratio: 3995.36 (Side area) 
+      Cumulative area ratio:    9.13
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   48.12
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:    1.96
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   10.15
+      Required ratio: 3817.16 (Side area) 
+      Cumulative area ratio:    6.93
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   36.11
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    1.87
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    9.79
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    1.87
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    9.79
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.33
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.10
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.17
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA__11739__A/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met3
+      Partial area ratio:    2.20
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   12.01
+      Required ratio: 3995.36 (Side area) 
+      Cumulative area ratio:   12.43
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   65.46
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:    1.96
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   10.15
+      Required ratio: 3817.16 (Side area) 
+      Cumulative area ratio:   10.23
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   53.46
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    3.30
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   17.35
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    3.30
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   17.35
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.38
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.05
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.11
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: _15914_/A (sky130_fd_sc_hd__clkbuf_4)
+    Layer: met3
+      Partial area ratio:    2.20
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   12.01
+      Required ratio: 3995.36 (Side area) 
+      Cumulative area ratio:  134.17
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  680.61
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:    1.96
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   10.15
+      Required ratio: 3817.16 (Side area) 
+      Cumulative area ratio:  131.97
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  668.60
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:  121.74
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  615.15
+      Required ratio:  400.00 (Side area) (VIOLATED)
+      Cumulative area ratio:  121.74
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  615.15
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.66
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.21
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.35
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.14
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.14
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA__15914__A/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met3
+      Partial area ratio:    2.20
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   12.01
+      Required ratio: 3995.36 (Side area) 
+      Cumulative area ratio:  140.10
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  710.80
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:    1.96
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   10.15
+      Required ratio: 3817.16 (Side area) 
+      Cumulative area ratio:  137.90
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  698.79
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    5.93
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   30.19
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    5.93
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   30.19
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.71
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.12
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.19
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA__15539__A/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met3
+      Partial area ratio:    2.20
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   12.01
+      Required ratio: 3995.36 (Side area) 
+      Cumulative area ratio:  140.29
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  711.99
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:    1.96
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   10.15
+      Required ratio: 3817.16 (Side area) 
+      Cumulative area ratio:  138.09
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  699.98
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    0.19
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    1.19
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    0.19
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    1.19
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.76
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.05
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: _15539_/A (sky130_fd_sc_hd__buf_4)
+    Layer: met3
+      Partial area ratio:    2.20
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   12.01
+      Required ratio: 3995.36 (Side area) 
+      Cumulative area ratio:  140.10
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  710.80
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:    1.96
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   10.15
+      Required ratio: 3817.16 (Side area) 
+      Cumulative area ratio:  137.90
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  698.79
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.85
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.09
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.21
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.12
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA__16699__A/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met3
+      Partial area ratio:    2.20
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   12.01
+      Required ratio: 3995.36 (Side area) 
+      Cumulative area ratio:  141.80
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  719.77
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:    1.96
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   10.15
+      Required ratio: 3817.16 (Side area) 
+      Cumulative area ratio:  139.60
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  707.76
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    1.70
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    8.97
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    1.70
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    8.97
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.75
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.03
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.10
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: _16699_/A (sky130_fd_sc_hd__clkbuf_4)
+    Layer: met3
+      Partial area ratio:    2.20
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   12.01
+      Required ratio: 3995.36 (Side area) 
+      Cumulative area ratio:  141.80
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  719.77
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:    1.96
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   10.15
+      Required ratio: 3817.16 (Side area) 
+      Cumulative area ratio:  139.60
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  707.76
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    1.70
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    8.97
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    1.70
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    8.97
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.82
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.03
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.17
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.14
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.14
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA__16600__A1/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met3
+      Partial area ratio:    2.20
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   12.01
+      Required ratio: 3995.36 (Side area) 
+      Cumulative area ratio:  141.33
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  717.17
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:    1.96
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   10.15
+      Required ratio: 3817.16 (Side area) 
+      Cumulative area ratio:  139.13
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  705.17
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    1.23
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    6.38
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    1.23
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    6.38
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.76
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.05
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: _16600_/A1 (sky130_fd_sc_hd__mux2_1)
+    Layer: met3
+      Partial area ratio:    2.20
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   12.01
+      Required ratio: 3995.36 (Side area) 
+      Cumulative area ratio:  140.10
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  710.80
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:    1.96
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   10.15
+      Required ratio: 3817.16 (Side area) 
+      Cumulative area ratio:  137.90
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  698.79
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    5.93
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   30.19
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    5.93
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   30.19
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.88
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.12
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.35
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.23
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.23
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: _11739_/A (sky130_fd_sc_hd__inv_2)
+    Layer: met3
+      Partial area ratio:    2.20
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   12.01
+      Required ratio: 3995.36 (Side area) 
+      Cumulative area ratio:   12.43
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   65.46
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:    1.96
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   10.15
+      Required ratio: 3817.16 (Side area) 
+      Cumulative area ratio:   10.23
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   53.46
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    3.30
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   17.35
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    3.30
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   17.35
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.37
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.05
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.11
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.06
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.06
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: _11309_/B1 (sky130_fd_sc_hd__o221a_4)
+    Layer: met3
+      Partial area ratio:    2.20
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   12.01
+      Required ratio: 3995.36 (Side area) 
+      Cumulative area ratio:    7.69
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   40.67
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:    1.96
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   10.15
+      Required ratio: 3817.16 (Side area) 
+      Cumulative area ratio:    5.49
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   28.67
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    0.43
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    2.35
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    0.43
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    2.35
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.27
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.05
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.10
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.06
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.06
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA__11311__B1/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met3
+      Partial area ratio:    2.20
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   12.01
+      Required ratio: 3995.36 (Side area) 
+      Cumulative area ratio:    7.26
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   38.33
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:    1.96
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   10.15
+      Required ratio: 3817.16 (Side area) 
+      Cumulative area ratio:    5.06
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   26.32
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    3.10
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   16.17
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    3.10
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   16.17
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.23
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.16
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.22
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: _11311_/B1 (sky130_fd_sc_hd__o221a_4)
+    Layer: met3
+      Partial area ratio:    2.20
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   12.01
+      Required ratio: 3995.36 (Side area) 
+      Cumulative area ratio:    7.82
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   41.32
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:    1.96
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   10.15
+      Required ratio: 3817.16 (Side area) 
+      Cumulative area ratio:    5.62
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   29.32
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    0.56
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    3.00
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    0.56
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    3.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.27
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.05
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.10
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.06
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.06
+      Required ratio:    0.00 (Cumulative area) 
+
+
+Net: u_core.imem_addr_o\[20\]
+  Pin: _18036_/A0 (sky130_fd_sc_hd__mux2_1)
+    Layer: met2
+      Partial area ratio:    2.25
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   11.48
+      Required ratio: 3473.72 (Side area) 
+      Cumulative area ratio:    3.12
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   16.20
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    0.87
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    4.72
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    0.87
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    4.72
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.04
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.27
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.23
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.23
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA__18036__A0/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met2
+      Partial area ratio:    2.25
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   11.48
+      Required ratio: 3473.72 (Side area) 
+      Cumulative area ratio:    3.12
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   16.20
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    0.87
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    4.72
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    0.87
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    4.72
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.04
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.11
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA__18024__A/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met2
+      Partial area ratio:    2.25
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   11.48
+      Required ratio: 3473.72 (Side area) 
+      Cumulative area ratio:    4.65
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   24.40
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    0.19
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    1.19
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    0.19
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    1.19
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.05
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: _18308_/A1 (sky130_fd_sc_hd__a22o_1)
+    Layer: met2
+      Partial area ratio:    2.25
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   11.48
+      Required ratio: 3473.72 (Side area) 
+      Cumulative area ratio:  118.62
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  599.90
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    2.59
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   13.36
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    2.59
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   13.36
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.03
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.15
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.12
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA__18308__A1/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met2
+      Partial area ratio:    2.25
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   11.48
+      Required ratio: 3473.72 (Side area) 
+      Cumulative area ratio:  118.62
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  599.90
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    2.59
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   13.36
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    2.59
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   13.36
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.03
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.10
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: _18024_/A (sky130_fd_sc_hd__and2_1)
+    Layer: met2
+      Partial area ratio:    2.25
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   11.48
+      Required ratio: 3473.72 (Side area) 
+      Cumulative area ratio:  116.04
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  586.54
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:  111.58
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  563.33
+      Required ratio:  400.00 (Side area) (VIOLATED)
+      Cumulative area ratio:  111.58
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  563.33
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.36
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.59
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.23
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.23
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA__18025__A/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met2
+      Partial area ratio:    2.25
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   11.48
+      Required ratio: 3473.72 (Side area) 
+      Cumulative area ratio:    4.46
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   23.21
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    2.21
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   11.72
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    2.21
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   11.72
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.16
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.22
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: _18025_/A (sky130_fd_sc_hd__nor2_1)
+    Layer: met2
+      Partial area ratio:    2.25
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   11.48
+      Required ratio: 3473.72 (Side area) 
+      Cumulative area ratio:    5.60
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   30.11
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    1.14
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    6.90
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    1.14
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    6.90
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.09
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.21
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.12
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+
+Net: u_core.mem_next_pc\[2\]
+  Pin: _19160_/B2 (sky130_fd_sc_hd__a32o_1)
+    Layer: met2
+      Partial area ratio:    0.75
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    4.08
+      Required ratio: 3119.36 (Side area) 
+      Cumulative area ratio:    3.43
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   17.88
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    2.68
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   13.80
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    2.68
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   13.80
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.09
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.21
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.12
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA__19160__B2/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met2
+      Partial area ratio:    0.75
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    4.08
+      Required ratio: 3119.36 (Side area) 
+      Cumulative area ratio:    1.39
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    7.49
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    0.64
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    3.41
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    0.64
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    3.41
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.05
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA__12745__A/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.05
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: _12745_/A (sky130_fd_sc_hd__and3_1)
+    Layer: met1
+      Partial area ratio:   91.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  459.67
+      Required ratio:  400.00 (Side area) (VIOLATED)
+      Cumulative area ratio:   91.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  459.67
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.36
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.59
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.23
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.23
+      Required ratio:    0.00 (Cumulative area) 
+
+
+Net: u_dmem_sram.dout0\[24\]
+  Pin: wire318/A (sky130_fd_sc_hd__clkbuf_2)
+    Layer: met4
+      Partial area ratio:    6.13
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   34.93
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:   92.91
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  476.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met3
+      Partial area ratio:    2.80
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   15.69
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:   86.78
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  441.07
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:    0.81
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    4.53
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:   83.97
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  425.38
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:   83.16
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  420.85
+      Required ratio:  400.00 (Side area) (VIOLATED)
+      Cumulative area ratio:   83.16
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  420.85
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M3M4_PR
+      Partial area ratio:    0.06
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.47
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.06
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.41
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.21
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.35
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.14
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.14
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA_wire318_A/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met4
+      Partial area ratio:    6.13
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   34.93
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:   92.91
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  476.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met3
+      Partial area ratio:    2.80
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   15.69
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:   86.78
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  441.07
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:    0.81
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    4.53
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:   83.97
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  425.38
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M3M4_PR
+      Partial area ratio:    0.06
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.45
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.06
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.39
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.05
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+
+Net: net38
+  Pin: output38/A (sky130_fd_sc_hd__clkbuf_4)
+    Layer: met3
+      Partial area ratio:   47.79
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  255.49
+      Required ratio: 4886.36 (Side area) 
+      Cumulative area ratio:  185.61
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  951.41
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:   23.59
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  119.06
+      Required ratio: 3469.40 (Side area) 
+      Cumulative area ratio:   32.85
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  166.51
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    1.91
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    9.99
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    1.91
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    9.99
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met4
+      Partial area ratio:    0.44
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    2.60
+      Required ratio: 4886.36 (Side area) 
+      Cumulative area ratio:  186.05
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  954.01
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M3M4_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    1.22
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.04
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.39
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.11
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.24
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.14
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.14
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA_output38_A/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met3
+      Partial area ratio:   47.79
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  255.49
+      Required ratio: 4886.36 (Side area) 
+      Cumulative area ratio:  183.70
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  941.42
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:   23.59
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  119.06
+      Required ratio: 3469.40 (Side area) 
+      Cumulative area ratio:   30.94
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  156.52
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    7.36
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   37.46
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    7.36
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   37.46
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met4
+      Partial area ratio:    0.44
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    2.60
+      Required ratio: 4886.36 (Side area) 
+      Cumulative area ratio:  184.14
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  944.02
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M3M4_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    1.04
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.04
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.21
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.10
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.17
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: _11944_/B1 (sky130_fd_sc_hd__a2bb2o_1)
+    Layer: met3
+      Partial area ratio:   47.79
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  255.49
+      Required ratio: 4886.36 (Side area) 
+      Cumulative area ratio:  177.22
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  908.88
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:   23.59
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  119.06
+      Required ratio: 3469.40 (Side area) 
+      Cumulative area ratio:   24.46
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  123.98
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    0.88
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    4.92
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    0.88
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    4.92
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met4
+      Partial area ratio:    0.44
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    2.60
+      Required ratio: 4886.36 (Side area) 
+      Cumulative area ratio:  177.66
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  911.48
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M3M4_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    1.14
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.04
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.31
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.04
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.27
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.23
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.23
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA__11944__B1/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met3
+      Partial area ratio:   47.79
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  255.49
+      Required ratio: 4886.36 (Side area) 
+      Cumulative area ratio:  177.22
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  908.88
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:   23.59
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  119.06
+      Required ratio: 3469.40 (Side area) 
+      Cumulative area ratio:   24.46
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  123.98
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    0.88
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    4.92
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    0.88
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    4.92
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met4
+      Partial area ratio:    0.44
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    2.60
+      Required ratio: 4886.36 (Side area) 
+      Cumulative area ratio:  177.66
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  911.48
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M3M4_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.98
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.04
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.15
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.04
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.11
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA__18545__A0/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met3
+      Partial area ratio:   47.79
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  255.49
+      Required ratio: 4886.36 (Side area) 
+      Cumulative area ratio:  176.34
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  903.97
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:   23.59
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  119.06
+      Required ratio: 3469.40 (Side area) 
+      Cumulative area ratio:   41.87
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  213.48
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met4
+      Partial area ratio:    0.44
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    2.60
+      Required ratio: 4886.36 (Side area) 
+      Cumulative area ratio:  176.78
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  906.56
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M3M4_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.99
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.04
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.62
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.05
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA_u_imem_sram.u_macro_din0[14]/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met3
+      Partial area ratio:   47.79
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  255.49
+      Required ratio: 4886.36 (Side area) 
+      Cumulative area ratio:  176.34
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  903.97
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:   23.59
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  119.06
+      Required ratio: 3469.40 (Side area) 
+      Cumulative area ratio:  128.56
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  648.48
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met4
+      Partial area ratio:    0.44
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    2.60
+      Required ratio: 4886.36 (Side area) 
+      Cumulative area ratio:  176.78
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  906.56
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M3M4_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.99
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.04
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.98
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.05
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: _18545_/A0 (sky130_fd_sc_hd__mux2_1)
+    Layer: met3
+      Partial area ratio:   47.79
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  255.49
+      Required ratio: 4886.36 (Side area) 
+      Cumulative area ratio:  176.34
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  903.97
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:   23.59
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  119.06
+      Required ratio: 3469.40 (Side area) 
+      Cumulative area ratio:  128.56
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  648.48
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:   86.69
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  435.00
+      Required ratio:  400.00 (Side area) (VIOLATED)
+      Cumulative area ratio:   86.69
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  435.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met4
+      Partial area ratio:    0.44
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    2.60
+      Required ratio: 4886.36 (Side area) 
+      Cumulative area ratio:  176.78
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  906.56
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M3M4_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    1.10
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.04
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    1.09
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.36
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.59
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.23
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.23
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: _18563_/A0 (sky130_fd_sc_hd__mux2_1)
+    Layer: met3
+      Partial area ratio:   47.79
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  255.49
+      Required ratio: 4886.36 (Side area) 
+      Cumulative area ratio:  176.34
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  903.97
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:   23.59
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  119.06
+      Required ratio: 3469.40 (Side area) 
+      Cumulative area ratio:   41.87
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  213.48
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:   15.67
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   80.67
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:   15.67
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   80.67
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met4
+      Partial area ratio:    0.44
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    2.60
+      Required ratio: 4886.36 (Side area) 
+      Cumulative area ratio:  176.78
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  906.56
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M3M4_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    1.10
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.04
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.73
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.36
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.59
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.23
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.23
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA__18563__A0/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met3
+      Partial area ratio:   47.79
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  255.49
+      Required ratio: 4886.36 (Side area) 
+      Cumulative area ratio:  176.34
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  903.97
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:   23.59
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  119.06
+      Required ratio: 3469.40 (Side area) 
+      Cumulative area ratio:   26.20
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  132.81
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    2.62
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   13.75
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    2.62
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   13.75
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met4
+      Partial area ratio:    0.44
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    2.60
+      Required ratio: 4886.36 (Side area) 
+      Cumulative area ratio:  176.78
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  906.56
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M3M4_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.94
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.04
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.21
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.10
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.17
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA__12068__A2/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met3
+      Partial area ratio:   47.79
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  255.49
+      Required ratio: 4886.36 (Side area) 
+      Cumulative area ratio:   74.95
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  393.23
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met4
+      Partial area ratio:    0.44
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    2.60
+      Required ratio: 4886.36 (Side area) 
+      Cumulative area ratio:   75.39
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  395.83
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:    3.38
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   17.49
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    3.58
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   18.69
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    0.19
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    1.19
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    0.19
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    1.19
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M3M4_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.23
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.06
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.18
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.05
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: _12068_/A2 (sky130_fd_sc_hd__a22o_1)
+    Layer: met3
+      Partial area ratio:   47.79
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  255.49
+      Required ratio: 4886.36 (Side area) 
+      Cumulative area ratio:   75.88
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  398.04
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met4
+      Partial area ratio:    0.44
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    2.60
+      Required ratio: 4886.36 (Side area) 
+      Cumulative area ratio:   76.32
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  400.63
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met2
+      Partial area ratio:    3.38
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   17.49
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    4.50
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   23.49
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    1.12
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    6.00
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    1.12
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    6.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M3M4_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.32
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.06
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.27
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.09
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.21
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.12
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA_u_dmem_sram.u_sram.u_macro_din0[14]/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met2
+      Partial area ratio:   17.97
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   90.98
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:   17.97
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:   90.98
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M3M4_PR
+      Partial area ratio:    0.01
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.31
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M2M3_PR
+      Partial area ratio:    0.18
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.30
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.05
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+
+Net: net321
+  Pin: ANTENNA__12605__A1/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met2
+      Partial area ratio:    1.59
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    8.25
+      Required ratio: 2927.24 (Side area) 
+      Cumulative area ratio:  104.83
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  525.05
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    0.64
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    3.41
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    0.64
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    3.41
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.05
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: _12605_/A1 (sky130_fd_sc_hd__a22o_1)
+    Layer: met2
+      Partial area ratio:    1.59
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    8.25
+      Required ratio: 2927.24 (Side area) 
+      Cumulative area ratio:  104.19
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  521.64
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:  102.60
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  513.39
+      Required ratio:  400.00 (Side area) (VIOLATED)
+      Cumulative area ratio:  102.60
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  513.39
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.18
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.30
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.12
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+
+Net: net338
+  Pin: ANTENNA__12588__A1/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met2
+      Partial area ratio:    2.43
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   12.44
+      Required ratio: 2927.24 (Side area) 
+      Cumulative area ratio:  111.91
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  564.82
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    0.64
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    3.41
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    0.64
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    3.41
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.05
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: _12588_/A1 (sky130_fd_sc_hd__a22o_1)
+    Layer: met2
+      Partial area ratio:    2.43
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:   12.44
+      Required ratio: 2927.24 (Side area) 
+      Cumulative area ratio:  111.27
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  561.41
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:  108.84
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  548.97
+      Required ratio:  400.00 (Side area) (VIOLATED)
+      Cumulative area ratio:  108.84
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  548.97
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.18
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.30
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.12
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+
+Net: net409
+  Pin: ANTENNA_wire408_A/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met2
+      Partial area ratio:    0.53
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    2.87
+      Required ratio: 3125.96 (Side area) 
+      Cumulative area ratio:  177.44
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  890.08
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    1.33
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    6.94
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    1.33
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    6.94
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.03
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.10
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: wire408/A (sky130_fd_sc_hd__buf_4)
+    Layer: met2
+      Partial area ratio:    0.53
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    2.87
+      Required ratio: 3125.96 (Side area) 
+      Cumulative area ratio:  177.44
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  890.08
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:    1.33
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    6.94
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    1.33
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    6.94
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.03
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.15
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.12
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: _11773_/A (sky130_fd_sc_hd__buf_4)
+    Layer: met2
+      Partial area ratio:    0.53
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    2.87
+      Required ratio: 3125.96 (Side area) 
+      Cumulative area ratio:  176.11
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  883.15
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: met1
+      Partial area ratio:  175.58
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:  880.27
+      Required ratio:  400.00 (Side area) (VIOLATED)
+      Cumulative area ratio:  175.58
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:  880.27
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:   75.00 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.18
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.30
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.12
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+  Pin: ANTENNA__11773__A/DIODE (sky130_fd_sc_hd__diode_2)
+    Layer: met1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio: 2773.88 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: li1
+      Partial area ratio:    0.00
+      Required ratio:    0.00 (Gate area) 
+      Partial area ratio:    0.00
+      Required ratio:  270.62 (Side area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative area) 
+      Cumulative area ratio:    0.00
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Via: M1M2_PR
+      Partial area ratio:    0.05
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+    Via: L1M1_PR
+      Partial area ratio:    0.07
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.07
+      Required ratio:    0.00 (Cumulative area) 
+
+
+[INFO ANT-0002] Found 11 net violations.
+[INFO ANT-0001] Found 11 pin violations.

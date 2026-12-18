@@ -1,0 +1,367 @@
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= Typical Corner ===================================
+
+Startpoint: u_imem_sram.u_macro
+            (falling edge-triggered flip-flop clocked by clk)
+Endpoint: _23536_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                         23.00   23.00   clock clk (fall edge)
+                          0.00   23.00   clock source latency
+                  0.00    0.00   23.00 v clk (in)
+     2    0.10                           clk (net)
+                  0.03    0.01   23.01 v clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+                  0.09    0.19   23.21 v clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+     8    0.12                           clknet_0_clk (net)
+                  0.09    0.01   23.21 v clkbuf_2_1_0_clk/A (sky130_fd_sc_hd__clkbuf_8)
+                  0.11    0.23   23.44 v clkbuf_2_1_0_clk/X (sky130_fd_sc_hd__clkbuf_8)
+     8    0.10                           clknet_2_1_0_clk (net)
+                  0.11    0.00   23.45 v clkbuf_4_7_0_clk/A (sky130_fd_sc_hd__clkbuf_8)
+                  0.06    0.19   23.64 v clkbuf_4_7_0_clk/X (sky130_fd_sc_hd__clkbuf_8)
+     4    0.04                           clknet_4_7_0_clk (net)
+                  0.06    0.00   23.64 v clkbuf_5_15__f_clk/A (sky130_fd_sc_hd__clkbuf_16)
+                  0.10    0.21   23.85 v clkbuf_5_15__f_clk/X (sky130_fd_sc_hd__clkbuf_16)
+    12    0.14                           clknet_5_15__leaf_clk (net)
+                  0.15    0.03   23.88 v u_imem_sram.u_macro/clk1 (sky130_sram_1kbyte_1rw1r_32x256_8)
+                  0.00    0.36   24.24 v u_imem_sram.u_macro/dout1[20] (sky130_sram_1kbyte_1rw1r_32x256_8)
+     1    0.01                           u_core.imem_inst_i[20] (net)
+                  0.00    0.00   24.24 v wire236/A (sky130_fd_sc_hd__clkbuf_8)
+                  0.19    0.20   24.44 v wire236/X (sky130_fd_sc_hd__clkbuf_8)
+     2    0.18                           net236 (net)
+                  0.25    0.09   24.52 v wire235/A (sky130_fd_sc_hd__clkbuf_2)
+                  0.07    0.23   24.75 v wire235/X (sky130_fd_sc_hd__clkbuf_2)
+     2    0.02                           net235 (net)
+                  0.07    0.00   24.75 v _11465_/A0 (sky130_fd_sc_hd__mux2_8)
+                  0.14    0.40   25.15 v _11465_/X (sky130_fd_sc_hd__mux2_8)
+     8    0.13                           _06880_ (net)
+                  0.16    0.04   25.19 v _11466_/B (sky130_fd_sc_hd__nand2_8)
+                  0.31    0.30   25.49 ^ _11466_/Y (sky130_fd_sc_hd__nand2_8)
+    14    0.18                           _06881_ (net)
+                  0.31    0.00   25.49 ^ _11475_/B (sky130_fd_sc_hd__or2_1)
+                  0.07    0.17   25.66 ^ _11475_/X (sky130_fd_sc_hd__or2_1)
+     1    0.01                           _06890_ (net)
+                  0.07    0.00   25.66 ^ _11476_/A (sky130_fd_sc_hd__clkbuf_8)
+                  0.19    0.23   25.89 ^ _11476_/X (sky130_fd_sc_hd__clkbuf_8)
+    12    0.11                           _06891_ (net)
+                  0.19    0.02   25.91 ^ _11477_/B (sky130_fd_sc_hd__nor2_4)
+                  0.12    0.13   26.05 v _11477_/Y (sky130_fd_sc_hd__nor2_4)
+    14    0.08                           _06892_ (net)
+                  0.12    0.01   26.06 v _13280_/A (sky130_fd_sc_hd__buf_2)
+                  0.14    0.25   26.31 v _13280_/X (sky130_fd_sc_hd__buf_2)
+    20    0.06                           _08234_ (net)
+                  0.14    0.00   26.31 v _13281_/C (sky130_fd_sc_hd__and3_1)
+                  0.04    0.22   26.53 v _13281_/X (sky130_fd_sc_hd__and3_1)
+     1    0.00                           _08235_ (net)
+                  0.04    0.00   26.53 v _13282_/C1 (sky130_fd_sc_hd__a221o_1)
+                  0.09    0.30   26.83 v _13282_/X (sky130_fd_sc_hd__a221o_1)
+     1    0.01                           _08236_ (net)
+                  0.09    0.00   26.83 v _13283_/B1 (sky130_fd_sc_hd__a31o_1)
+                  0.07    0.23   27.06 v _13283_/X (sky130_fd_sc_hd__a31o_1)
+     1    0.01                           _08237_ (net)
+                  0.07    0.00   27.06 v _13287_/A1 (sky130_fd_sc_hd__o32a_1)
+                  0.06    0.35   27.42 v _13287_/X (sky130_fd_sc_hd__o32a_1)
+     1    0.00                           _08241_ (net)
+                  0.06    0.00   27.42 v _13288_/A1 (sky130_fd_sc_hd__mux2_1)
+                  0.06    0.30   27.72 v _13288_/X (sky130_fd_sc_hd__mux2_1)
+     1    0.00                           _08242_ (net)
+                  0.06    0.00   27.72 v _13290_/B1 (sky130_fd_sc_hd__o22a_1)
+                  0.17    0.31   28.02 v _13290_/X (sky130_fd_sc_hd__o22a_1)
+     2    0.03                           _08244_ (net)
+                  0.17    0.00   28.03 v _13291_/A1 (sky130_fd_sc_hd__mux2_1)
+                  0.06    0.35   28.37 v _13291_/X (sky130_fd_sc_hd__mux2_1)
+     1    0.00                           _08245_ (net)
+                  0.06    0.00   28.37 v _13292_/A0 (sky130_fd_sc_hd__mux2_1)
+                  0.06    0.30   28.67 v _13292_/X (sky130_fd_sc_hd__mux2_1)
+     1    0.00                           _08246_ (net)
+                  0.06    0.00   28.67 v _13293_/A1 (sky130_fd_sc_hd__mux2_1)
+                  0.06    0.30   28.97 v _13293_/X (sky130_fd_sc_hd__mux2_1)
+     1    0.00                           _08247_ (net)
+                  0.06    0.00   28.97 v _13294_/A1 (sky130_fd_sc_hd__mux2_1)
+                  0.06    0.30   29.28 v _13294_/X (sky130_fd_sc_hd__mux2_1)
+     1    0.00                           _08248_ (net)
+                  0.06    0.00   29.28 v _13295_/A0 (sky130_fd_sc_hd__mux2_1)
+                  0.06    0.29   29.57 v _13295_/X (sky130_fd_sc_hd__mux2_1)
+     1    0.00                           _08249_ (net)
+                  0.06    0.00   29.57 v _13296_/A0 (sky130_fd_sc_hd__mux2_1)
+                  0.06    0.28   29.85 v _13296_/X (sky130_fd_sc_hd__mux2_1)
+     1    0.00                           _08250_ (net)
+                  0.06    0.00   29.85 v _13297_/A1 (sky130_fd_sc_hd__mux2_1)
+                  0.06    0.30   30.15 v _13297_/X (sky130_fd_sc_hd__mux2_1)
+     1    0.00                           _08251_ (net)
+                  0.06    0.00   30.15 v _13298_/A1 (sky130_fd_sc_hd__mux2_1)
+                  0.06    0.31   30.46 v _13298_/X (sky130_fd_sc_hd__mux2_1)
+     1    0.00                           _08252_ (net)
+                  0.06    0.00   30.46 v _13299_/A0 (sky130_fd_sc_hd__mux2_1)
+                  0.06    0.29   30.75 v _13299_/X (sky130_fd_sc_hd__mux2_1)
+     1    0.00                           _08253_ (net)
+                  0.06    0.00   30.75 v _13300_/A1 (sky130_fd_sc_hd__mux2_1)
+                  0.06    0.30   31.05 v _13300_/X (sky130_fd_sc_hd__mux2_1)
+     1    0.00                           _08254_ (net)
+                  0.06    0.00   31.05 v _13301_/A1 (sky130_fd_sc_hd__mux2_1)
+                  0.06    0.30   31.36 v _13301_/X (sky130_fd_sc_hd__mux2_1)
+     1    0.00                           _08255_ (net)
+                  0.06    0.00   31.36 v _13302_/A1 (sky130_fd_sc_hd__mux2_1)
+                  0.07    0.31   31.67 v _13302_/X (sky130_fd_sc_hd__mux2_1)
+     1    0.01                           _08256_ (net)
+                  0.07    0.00   31.67 v _13303_/A1 (sky130_fd_sc_hd__mux2_1)
+                  0.06    0.30   31.97 v _13303_/X (sky130_fd_sc_hd__mux2_1)
+     1    0.00                           _08257_ (net)
+                  0.06    0.00   31.97 v _13304_/A1 (sky130_fd_sc_hd__mux2_1)
+                  0.06    0.30   32.27 v _13304_/X (sky130_fd_sc_hd__mux2_1)
+     1    0.00                           _08258_ (net)
+                  0.06    0.00   32.27 v _13305_/A1 (sky130_fd_sc_hd__mux2_1)
+                  0.06    0.30   32.57 v _13305_/X (sky130_fd_sc_hd__mux2_1)
+     1    0.00                           _08259_ (net)
+                  0.06    0.00   32.57 v _13306_/A1 (sky130_fd_sc_hd__mux2_1)
+                  0.06    0.30   32.87 v _13306_/X (sky130_fd_sc_hd__mux2_1)
+     1    0.00                           _08260_ (net)
+                  0.06    0.00   32.87 v _13307_/C1 (sky130_fd_sc_hd__a211o_1)
+                  0.08    0.26   33.13 v _13307_/X (sky130_fd_sc_hd__a211o_1)
+     1    0.01                           _08261_ (net)
+                  0.08    0.00   33.13 v _13309_/B1 (sky130_fd_sc_hd__a221o_1)
+                  0.09    0.34   33.47 v _13309_/X (sky130_fd_sc_hd__a221o_1)
+     1    0.01                           _08263_ (net)
+                  0.09    0.00   33.47 v _13311_/B1 (sky130_fd_sc_hd__a221o_1)
+                  0.11    0.37   33.84 v _13311_/X (sky130_fd_sc_hd__a221o_1)
+     2    0.02                           _08265_ (net)
+                  0.11    0.00   33.84 v _13313_/A2 (sky130_fd_sc_hd__a31o_1)
+                  0.11    0.30   34.14 v _13313_/X (sky130_fd_sc_hd__a31o_1)
+     2    0.02                           _08267_ (net)
+                  0.11    0.00   34.15 v _13314_/C1 (sky130_fd_sc_hd__o211a_1)
+                  0.04    0.14   34.29 v _13314_/X (sky130_fd_sc_hd__o211a_1)
+     1    0.00                           _00139_ (net)
+                  0.04    0.00   34.29 v _23536_/D (sky130_fd_sc_hd__dfrtp_1)
+                                 34.29   data arrival time
+
+                         46.00   46.00   clock clk (rise edge)
+                          0.00   46.00   clock source latency
+                  0.00    0.00   46.00 ^ clk (in)
+     2    0.11                           clk (net)
+                  0.03    0.01   46.01 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+                  0.13    0.19   46.21 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+     8    0.12                           clknet_0_clk (net)
+                  0.13    0.01   46.21 ^ clkbuf_2_1_0_clk/A (sky130_fd_sc_hd__clkbuf_8)
+                  0.17    0.26   46.47 ^ clkbuf_2_1_0_clk/X (sky130_fd_sc_hd__clkbuf_8)
+     8    0.10                           clknet_2_1_0_clk (net)
+                  0.17    0.00   46.48 ^ clkbuf_4_6_0_clk/A (sky130_fd_sc_hd__clkbuf_8)
+                  0.09    0.21   46.68 ^ clkbuf_4_6_0_clk/X (sky130_fd_sc_hd__clkbuf_8)
+     4    0.04                           clknet_4_6_0_clk (net)
+                  0.09    0.00   46.68 ^ clkbuf_5_13__f_clk/A (sky130_fd_sc_hd__clkbuf_16)
+                  0.10    0.19   46.87 ^ clkbuf_5_13__f_clk/X (sky130_fd_sc_hd__clkbuf_16)
+    12    0.09                           clknet_5_13__leaf_clk (net)
+                  0.10    0.00   46.88 ^ clkbuf_leaf_209_clk/A (sky130_fd_sc_hd__clkbuf_16)
+                  0.04    0.15   47.03 ^ clkbuf_leaf_209_clk/X (sky130_fd_sc_hd__clkbuf_16)
+     6    0.02                           clknet_leaf_209_clk (net)
+                  0.04    0.00   47.03 ^ _23536_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                         -0.35   46.68   clock uncertainty
+                          0.00   46.68   clock reconvergence pessimism
+                         -0.11   46.56   library setup time
+                                 46.56   data required time
+-----------------------------------------------------------------------------
+                                 46.56   data required time
+                                -34.29   data arrival time
+-----------------------------------------------------------------------------
+                                 12.28   slack (MET)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= Typical Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= Typical Corner ===================================
+
+max slew
+
+Pin                                    Limit    Slew   Slack
+------------------------------------------------------------
+u_imem_sram.u_macro/addr1[7]            0.04    0.17   -0.13 (VIOLATED)
+u_imem_sram.u_macro/addr1[2]            0.04    0.16   -0.12 (VIOLATED)
+u_imem_sram.u_macro/addr1[1]            0.04    0.16   -0.12 (VIOLATED)
+u_imem_sram.u_macro/addr1[3]            0.04    0.15   -0.11 (VIOLATED)
+u_imem_sram.u_macro/addr1[6]            0.04    0.15   -0.11 (VIOLATED)
+u_imem_sram.u_macro/addr0[6]            0.04    0.15   -0.11 (VIOLATED)
+u_imem_sram.u_macro/addr0[2]            0.04    0.15   -0.11 (VIOLATED)
+u_imem_sram.u_macro/addr1[4]            0.04    0.15   -0.11 (VIOLATED)
+u_imem_sram.u_macro/addr0[1]            0.04    0.15   -0.11 (VIOLATED)
+u_imem_sram.u_macro/addr0[7]            0.04    0.15   -0.11 (VIOLATED)
+u_imem_sram.u_macro/addr1[5]            0.04    0.15   -0.11 (VIOLATED)
+u_dmem_sram.u_sram.u_macro/wmask0[3]    0.04    0.15   -0.11 (VIOLATED)
+u_imem_sram.u_macro/addr0[4]            0.04    0.15   -0.11 (VIOLATED)
+u_imem_sram.u_macro/addr0[5]            0.04    0.15   -0.11 (VIOLATED)
+u_dmem_sram.u_sram.u_macro/addr0[5]     0.04    0.15   -0.11 (VIOLATED)
+u_imem_sram.u_macro/addr0[3]            0.04    0.15   -0.11 (VIOLATED)
+u_dmem_sram.u_sram.u_macro/addr0[2]     0.04    0.14   -0.10 (VIOLATED)
+u_dmem_sram.u_sram.u_macro/addr0[4]     0.04    0.14   -0.10 (VIOLATED)
+u_dmem_sram.u_sram.u_macro/wmask0[2]    0.04    0.14   -0.10 (VIOLATED)
+u_dmem_sram.u_sram.u_macro/addr0[6]     0.04    0.14   -0.10 (VIOLATED)
+u_dmem_sram.u_sram.u_macro/wmask0[1]    0.04    0.14   -0.10 (VIOLATED)
+u_dmem_sram.u_sram.u_macro/addr0[7]     0.04    0.14   -0.10 (VIOLATED)
+u_dmem_sram.u_sram.u_macro/wmask0[0]    0.04    0.14   -0.10 (VIOLATED)
+u_imem_sram.u_macro/wmask0[3]           0.04    0.14   -0.10 (VIOLATED)
+u_imem_sram.u_macro/wmask0[0]           0.04    0.14   -0.10 (VIOLATED)
+u_dmem_sram.u_sram.u_macro/addr0[3]     0.04    0.14   -0.10 (VIOLATED)
+u_dmem_sram.u_sram.u_macro/addr0[0]     0.04    0.14   -0.10 (VIOLATED)
+u_imem_sram.u_macro/addr0[0]            0.04    0.14   -0.10 (VIOLATED)
+u_imem_sram.u_macro/wmask0[2]           0.04    0.14   -0.10 (VIOLATED)
+u_imem_sram.u_macro/wmask0[1]           0.04    0.14   -0.10 (VIOLATED)
+u_imem_sram.u_macro/addr1[0]            0.04    0.14   -0.10 (VIOLATED)
+u_dmem_sram.u_sram.u_macro/addr0[1]     0.04    0.05   -0.01 (VIOLATED)
+
+max capacitance
+
+Pin                                    Limit     Cap   Slack
+------------------------------------------------------------
+u_imem_sram.u_macro/dout0[10]           0.03    0.04   -0.01 (VIOLATED)
+u_dmem_sram.u_sram.u_macro/dout0[1]     0.03    0.04   -0.01 (VIOLATED)
+u_imem_sram.u_macro/dout0[11]           0.03    0.04   -0.01 (VIOLATED)
+u_dmem_sram.u_sram.u_macro/dout0[31]    0.03    0.04   -0.01 (VIOLATED)
+u_imem_sram.u_macro/dout0[6]            0.03    0.04   -0.01 (VIOLATED)
+u_dmem_sram.u_sram.u_macro/dout0[22]    0.03    0.04   -0.01 (VIOLATED)
+u_dmem_sram.u_sram.u_macro/dout0[25]    0.03    0.04   -0.01 (VIOLATED)
+u_dmem_sram.u_sram.u_macro/dout0[20]    0.03    0.04   -0.01 (VIOLATED)
+u_imem_sram.u_macro/dout0[8]            0.03    0.04   -0.01 (VIOLATED)
+u_dmem_sram.u_sram.u_macro/dout0[21]    0.03    0.03   -0.01 (VIOLATED)
+u_dmem_sram.u_sram.u_macro/dout0[0]     0.03    0.03   -0.01 (VIOLATED)
+u_imem_sram.u_macro/dout0[15]           0.03    0.03   -0.01 (VIOLATED)
+u_imem_sram.u_macro/dout0[9]            0.03    0.03   -0.01 (VIOLATED)
+u_imem_sram.u_macro/dout0[18]           0.03    0.03   -0.01 (VIOLATED)
+u_imem_sram.u_macro/dout0[19]           0.03    0.03   -0.01 (VIOLATED)
+u_dmem_sram.u_sram.u_macro/dout0[24]    0.03    0.03   -0.01 (VIOLATED)
+u_dmem_sram.u_sram.u_macro/dout0[26]    0.03    0.03   -0.01 (VIOLATED)
+u_dmem_sram.u_sram.u_macro/dout0[2]     0.03    0.03   -0.01 (VIOLATED)
+u_imem_sram.u_macro/dout0[23]           0.03    0.03   -0.00 (VIOLATED)
+u_dmem_sram.u_sram.u_macro/dout0[27]    0.03    0.03   -0.00 (VIOLATED)
+u_imem_sram.u_macro/dout0[5]            0.03    0.03   -0.00 (VIOLATED)
+u_imem_sram.u_macro/dout0[20]           0.03    0.03   -0.00 (VIOLATED)
+u_dmem_sram.u_sram.u_macro/dout0[30]    0.03    0.03   -0.00 (VIOLATED)
+u_dmem_sram.u_sram.u_macro/dout0[6]     0.03    0.03   -0.00 (VIOLATED)
+u_dmem_sram.u_sram.u_macro/dout0[28]    0.03    0.03   -0.00 (VIOLATED)
+u_dmem_sram.u_sram.u_macro/dout0[29]    0.03    0.03   -0.00 (VIOLATED)
+u_imem_sram.u_macro/dout0[14]           0.03    0.03   -0.00 (VIOLATED)
+u_dmem_sram.u_sram.u_macro/dout0[5]     0.03    0.03   -0.00 (VIOLATED)
+u_imem_sram.u_macro/dout0[21]           0.03    0.03   -0.00 (VIOLATED)
+u_imem_sram.u_macro/dout0[12]           0.03    0.03   -0.00 (VIOLATED)
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 78 unannotated drivers.
+ ext_irq_i
+ ext_wb_ack_i
+ ext_wb_dat_i[0]
+ ext_wb_dat_i[10]
+ ext_wb_dat_i[11]
+ ext_wb_dat_i[12]
+ ext_wb_dat_i[13]
+ ext_wb_dat_i[14]
+ ext_wb_dat_i[15]
+ ext_wb_dat_i[16]
+ ext_wb_dat_i[17]
+ ext_wb_dat_i[18]
+ ext_wb_dat_i[19]
+ ext_wb_dat_i[1]
+ ext_wb_dat_i[20]
+ ext_wb_dat_i[21]
+ ext_wb_dat_i[22]
+ ext_wb_dat_i[23]
+ ext_wb_dat_i[24]
+ ext_wb_dat_i[25]
+ ext_wb_dat_i[26]
+ ext_wb_dat_i[27]
+ ext_wb_dat_i[28]
+ ext_wb_dat_i[29]
+ ext_wb_dat_i[2]
+ ext_wb_dat_i[30]
+ ext_wb_dat_i[31]
+ ext_wb_dat_i[3]
+ ext_wb_dat_i[4]
+ ext_wb_dat_i[5]
+ ext_wb_dat_i[6]
+ ext_wb_dat_i[7]
+ ext_wb_dat_i[8]
+ ext_wb_dat_i[9]
+ rv32i_soc_top_464/HI
+ rv32i_soc_top_465/HI
+ u_dmem_sram.u_sram.u_macro/dout1[0]
+ u_dmem_sram.u_sram.u_macro/dout1[10]
+ u_dmem_sram.u_sram.u_macro/dout1[11]
+ u_dmem_sram.u_sram.u_macro/dout1[12]
+ u_dmem_sram.u_sram.u_macro/dout1[13]
+ u_dmem_sram.u_sram.u_macro/dout1[14]
+ u_dmem_sram.u_sram.u_macro/dout1[15]
+ u_dmem_sram.u_sram.u_macro/dout1[16]
+ u_dmem_sram.u_sram.u_macro/dout1[17]
+ u_dmem_sram.u_sram.u_macro/dout1[18]
+ u_dmem_sram.u_sram.u_macro/dout1[19]
+ u_dmem_sram.u_sram.u_macro/dout1[1]
+ u_dmem_sram.u_sram.u_macro/dout1[20]
+ u_dmem_sram.u_sram.u_macro/dout1[21]
+ u_dmem_sram.u_sram.u_macro/dout1[22]
+ u_dmem_sram.u_sram.u_macro/dout1[23]
+ u_dmem_sram.u_sram.u_macro/dout1[24]
+ u_dmem_sram.u_sram.u_macro/dout1[25]
+ u_dmem_sram.u_sram.u_macro/dout1[26]
+ u_dmem_sram.u_sram.u_macro/dout1[27]
+ u_dmem_sram.u_sram.u_macro/dout1[28]
+ u_dmem_sram.u_sram.u_macro/dout1[29]
+ u_dmem_sram.u_sram.u_macro/dout1[2]
+ u_dmem_sram.u_sram.u_macro/dout1[30]
+ u_dmem_sram.u_sram.u_macro/dout1[31]
+ u_dmem_sram.u_sram.u_macro/dout1[3]
+ u_dmem_sram.u_sram.u_macro/dout1[4]
+ u_dmem_sram.u_sram.u_macro/dout1[5]
+ u_dmem_sram.u_sram.u_macro/dout1[6]
+ u_dmem_sram.u_sram.u_macro/dout1[7]
+ u_dmem_sram.u_sram.u_macro/dout1[8]
+ u_dmem_sram.u_sram.u_macro/dout1[9]
+ u_dmem_sram.u_sram.u_macro_455/HI
+ u_dmem_sram.u_sram.u_macro_456/HI
+ u_dmem_sram.u_sram.u_macro_457/HI
+ u_dmem_sram.u_sram.u_macro_458/HI
+ u_dmem_sram.u_sram.u_macro_459/HI
+ u_dmem_sram.u_sram.u_macro_460/HI
+ u_dmem_sram.u_sram.u_macro_461/HI
+ u_dmem_sram.u_sram.u_macro_462/HI
+ u_dmem_sram.u_sram.u_macro_466/LO
+ u_imem_sram.u_macro_463/HI
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 32
+max fanout violation count 0
+max cap violation count 30
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================
+Warning: There are 12 unconstrained endpoints.
+  ext_wb_adr_o[0]
+  ext_wb_adr_o[1]
+  u_dmem_sram.u_sram.u_macro/addr1[0]
+  u_dmem_sram.u_sram.u_macro/addr1[1]
+  u_dmem_sram.u_sram.u_macro/addr1[2]
+  u_dmem_sram.u_sram.u_macro/addr1[3]
+  u_dmem_sram.u_sram.u_macro/addr1[4]
+  u_dmem_sram.u_sram.u_macro/addr1[5]
+  u_dmem_sram.u_sram.u_macro/addr1[6]
+  u_dmem_sram.u_sram.u_macro/addr1[7]
+  u_dmem_sram.u_sram.u_macro/csb1
+  u_imem_sram.u_macro/csb1
