@@ -1,0 +1,32 @@
+# Reproducible Randomized Hazard Fuzzer Baseline
+
+PROG_SEED=0x5a179c3b
+WB_SEED=0xdeadbeef
+
+Compile Command (from sim/):
+iverilog -Wall -I ..\rtl -o .\tb_fuzzer.vvp ..\rtl\alu.v ..\rtl\regfile.v ..\rtl\imm_gen.v ..\rtl\decoder.v ..\rtl\branch_unit.v ..\rtl\forwarding_unit.v ..\rtl\hazard_unit.v ..\rtl\csr_file.v ..\rtl\pipe_if_id.v ..\rtl\pipe_id_ex.v ..\rtl\pipe_ex_mem.v ..\rtl\pipe_mem_wb.v ..\rtl\load_store_unit.v ..\rtl\wb_intercon.v ..\rtl\rv32i_core.v ..\tb\tb_fuzzer.v
+
+Default Run Command:
+vvp .\tb_fuzzer.vvp
+
+Override Seeds Example:
+vvp .\tb_fuzzer.vvp +PROG_SEED=12345678 +WB_SEED=87654321
+
+Observed Default Seed Results (12 Randomized Rounds):
+- prog_seed:                 0x5a179c3b
+- wb_seed:                   0xdeadbeef
+- Cycles simulated:          11649
+- Instructions retired:      5738
+- Wishbone transactions:     1029
+- Wishbone stall cycles:     2550
+- Branches retired:          467
+- Loads retired:             598
+- Stores retired:            431
+- CSR instructions retired:  1419
+- Total traps handled (MRET):244 (244 MRETs)
+  - Misaligned load/store:   119
+  - Access fault (bus err):  6
+  - Inst addr misaligned:    44
+  - ECALL (M-mode):          29
+  - Illegal instruction:     46
+- Errors:                    0

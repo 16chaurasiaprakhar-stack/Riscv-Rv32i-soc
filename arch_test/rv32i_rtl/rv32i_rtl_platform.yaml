@@ -1,0 +1,10 @@
+mtime:
+  implemented: true
+  address: 0xf0000000
+mtimecmp:
+  implemented: true
+  address: 0xf0000008
+nmi:
+  label: rvtest_entry_point
+reset:
+  label: rvtest_entry_point

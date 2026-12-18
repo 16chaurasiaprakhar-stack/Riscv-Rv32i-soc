@@ -1,0 +1,33 @@
+# Simulation & coverage transient artifacts
+sim/*.vvp
+sim/*.vcd
+sim/*.log
+sim/traces/
+sim/cov_build/
+sim/cov_data/
+sim/cov_annotated/
+sim/.dtc_shim/
+*.vvp
+*.vcd
+
+# RISC-V architectural test suite (cloned/generated locally)
+arch_test/riscv-arch-test/
+arch_test/riscof_work*/
+arch_test/.runtime/
+arch_test/*.sig
+arch_test/*.elf
+arch_test/*.tohost
+
+# OpenLane local reruns (canonical tapeout lives under tapeout/)
+openlane/runs/
+
+# Build temporaries (keep sw/build/*.{elf,hex,dis,tohost} and tapeout/ tracked)
+*.o
+
+# Python & OS artifacts
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+*.swp
