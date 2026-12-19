@@ -177,4 +177,4 @@ The full regression suite (`sim/run_sim.bat`, compiled with `iverilog -Wall` and
 | `[4/5]` `tb_memory` | Sync 1-cycle OpenRAM/Wishbone, LSU byte/half/word, load-use, retirement counts, `LW -> BEQ` flush | **PASS** (15/15 checks clean, 0 errors) |
 | `[5/5]` `tb_traps` | CSR variants (`CSRRW`/`CSRRS`/`CSRRC`/`CSRRWI`/`CSRRSI`/`CSRRCI`), Rule F1, Rule F2 (5/5), `ECALL`, Illegal, Misaligned Load/Store + Rule F3, CLINT timer IRQ (hardware-captured `mepc = 0x0000006c` with no ISR overwrite), `ECALL@0xAC` priority over pending `TimerIRQ@0xB4`, `FENCE`/`WFI`/`MRET` retirement (`trap_cnt = 7`, `7x MRET`) | **PASS** (20/20 checks clean, 0 errors) |
 
-- **Total Verified Phase Checks:** 52/52 checks PASS (17 + 15 + 20) plus both unit suites (`tb_alu`, `tb_regfile`), 0 errors, 0 `iverilog -Wall` warnings. 
+- **Total Verified Phase Checks:** 52/52 checks PASS (17 + 15 + 20) plus both unit suites (`tb_alu`, `tb_regfile`), 0 errors, 0 `iverilog -Wall` warnings.
