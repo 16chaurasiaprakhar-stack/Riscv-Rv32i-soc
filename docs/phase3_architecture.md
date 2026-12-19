@@ -169,7 +169,7 @@ When `mtime >= mtimecmp`, `clint.v` asserts `timer_irq_o`, driving `csr_file`'s 
 
 The full regression suite (`sim/run_sim.bat`, compiled with `iverilog -Wall` and verified independently across all 5 suites with 0 warnings and 0 errors):
 
-| Suite | Scope | Verified Result |
+| Suite | Scope | Verified Result | 
 | :--- | :--- | :--- |
 | `[1/5]` `tb_alu` | All 10 RV32I ALU operations & zero flag | **PASS** (14 check calls, 0 errors) |
 | `[2/5]` `tb_regfile` | Dual read, `x0` hardwire, WB bypass | **PASS** (3 test blocks, 0 errors) |
