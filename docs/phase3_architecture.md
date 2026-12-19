@@ -1,6 +1,6 @@
 # Phase 3 Architecture: Machine-Mode CSRs, Precise Trap Engine & CLINT Timer
 
-## 1. System Overview 
+## 1. System Overview
 
 Phase 3 implements the privileged Machine-Mode architecture for the 5-stage in-order RV32I processor. This includes the Control and Status Register file (`csr_file.v`), CSR instruction decoding and execution (`csrrw`, `csrrs`, `csrrc`, `csrrwi`, `csrrsi`, `csrrci`), precise hardware trap entry and `mret` return sequencing, pipeline hazard interlocks for in-flight CSR writes (Rule F1), write-suppression on zero-operands (Rule F2), and the Core Local Interruptor (`clint.v`) mapped via Wishbone Slave 2.
 
