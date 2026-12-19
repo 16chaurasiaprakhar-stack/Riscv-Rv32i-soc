@@ -67,7 +67,7 @@ sequenceDiagram
     WB->>IF: Redirect PC <= mtvec, flush IF, ID, EX, MEM
 ```
 
-### Supported Trap Sources & Priority 
+### Supported Trap Sources & Priority
 
 When multiple events coincide at the retirement boundary, synchronous exceptions take priority over asynchronous interrupts (governing limitation L3):
 
