@@ -165,7 +165,7 @@ When `mtime >= mtimecmp`, `clint.v` asserts `timer_irq_o`, driving `csr_file`'s 
 
 ---
 
-## 6. Verification Results
+## 6. Verification Results 
 
 The full regression suite (`sim/run_sim.bat`, compiled with `iverilog -Wall` and verified independently across all 5 suites with 0 warnings and 0 errors):
 
