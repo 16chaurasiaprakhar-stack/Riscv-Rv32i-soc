@@ -67,7 +67,7 @@ sequenceDiagram
     WB->>IF: Redirect PC <= mtvec, flush IF, ID, EX, MEM
 ```
 
-### Supported Trap Sources & Priority
+### Supported Trap Sources & Priority 
 
 When multiple events coincide at the retirement boundary, synchronous exceptions take priority over asynchronous interrupts (governing limitation L3):
 
@@ -147,7 +147,7 @@ endcase
 
 ---
 
-### 4.4 Blueprint Rule F3: Memory Protection on Misaligned Store 
+### 4.4 Blueprint Rule F3: Memory Protection on Misaligned Store
 
 When a misaligned store occurs, the hardware gates `dmem_we_o = mem_write_i && !misaligned_o` in `load_store_unit.v`. This guarantees that the D-SRAM contents remain uncorrupted while the exception propagates to WB to trigger the trap.
 
