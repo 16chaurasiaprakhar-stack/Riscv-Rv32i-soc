@@ -1,4 +1,4 @@
-# Phase 3 Architecture: Machine-Mode CSRs, Precise Trap Engine & CLINT Timer 
+# Phase 3 Architecture: Machine-Mode CSRs, Precise Trap Engine & CLINT Timer
 
 ## 1. System Overview
 
@@ -147,7 +147,7 @@ endcase
 
 ---
 
-### 4.4 Blueprint Rule F3: Memory Protection on Misaligned Store
+### 4.4 Blueprint Rule F3: Memory Protection on Misaligned Store 
 
 When a misaligned store occurs, the hardware gates `dmem_we_o = mem_write_i && !misaligned_o` in `load_store_unit.v`. This guarantees that the D-SRAM contents remain uncorrupted while the exception propagates to WB to trigger the trap.
 
