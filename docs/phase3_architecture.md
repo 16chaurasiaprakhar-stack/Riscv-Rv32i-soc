@@ -1,4 +1,4 @@
-# Phase 3 Architecture: Machine-Mode CSRs, Precise Trap Engine & CLINT Timer
+# Phase 3 Architecture: Machine-Mode CSRs, Precise Trap Engine & CLINT Timer 
 
 ## 1. System Overview
 
