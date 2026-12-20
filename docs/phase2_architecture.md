@@ -110,7 +110,7 @@ Bridges standard Wishbone B4 Classic slave signals (`wb_cyc_i`, `wb_stb_i`, `wb_
 
 ---
 
-### 3.4 Wishbone Interconnect Crossbar (`wb_intercon.v`)
+### 3.4 Wishbone Interconnect Crossbar (`wb_intercon.v`) 
 
 Single-master, 3-slave crossbar that decodes CPU data memory requests based on high address bits:
 
