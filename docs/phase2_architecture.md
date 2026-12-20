@@ -218,7 +218,7 @@ The testbench [`tb_memory.v`](file:///C:/Users/prakh/.gemini/antigravity/scratch
 7. **Synchronous Retirement & Load-Use + Branch Flush (`LW -> BEQ`)**:
    - Verifies complete retirement tracking across 10 stores, 14 loads, 1 branch, and 0 flushed retires (**PASS**).
    - `LW x27` followed immediately by `BEQ x27, x1` verifies load-use stall + synchronous OpenRAM/Wishbone wait-state + branch flush interaction (**PASS**).
- 
+
 ### Execution Summary:
 All unit and Phase 1–2 test suites execute cleanly via `sim\run_sim.bat` (`iverilog -Wall` with 0 warnings):
 - **ALU Unit Test (`tb_alu`)**: 14 check calls passed, 0 errors.
