@@ -119,7 +119,7 @@ Single-master, 3-slave crossbar that decodes CPU data memory requests based on h
 - **Slave 2 Selection**: `m_wb_adr_i[31:16] == 16'hF000` (Peripheral / CLINT range).
 - **Default / Unmapped**: When accessed, acknowledges transaction immediately with zero read data to prevent pipeline deadlocks.
 
-```mermaid
+```mermaid 
 sequenceDiagram
     autonumber
     participant Core as rv32i_core (MEM)
