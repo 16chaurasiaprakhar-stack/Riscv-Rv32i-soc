@@ -137,7 +137,7 @@ sequenceDiagram
 
 ---
 
-### 3.5 Load-Use Hazard Interlocking (`hazard_unit.v`, `decoder.v`, `rv32i_core.v`)
+### 3.5 Load-Use Hazard Interlocking (`hazard_unit.v`, `decoder.v`, `rv32i_core.v`) 
 
 A Load-Use hazard occurs when an instruction immediately following a load instruction depends on the register being loaded. In a 5-stage pipeline, the loaded value is not available from the memory until the end of the MEM stage, whereas the dependent instruction needs the value at the beginning of the EX stage.
 
