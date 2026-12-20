@@ -172,7 +172,7 @@ This guarantees back-to-back RAW dependencies for store data (e.g., `ADDI x8, x0
 
 ---
 
-### 3.7 Verification Retirement Probe 
+### 3.7 Verification Retirement Probe
 
 To support automated lockstep verification against Spike (Phase 4), `rv32i_core.v` and `rv32i_soc_top.v` expose a unified retirement probe covering **all** committed instructions:
 - `retire_valid_o`: Asserted high for every valid non-trapping instruction retiring at WB (`wb_valid && !wb_trap_valid`) — including ALU ops, loads, stores, branches, `jal`/`jalr` targeting `x0`, `mret`, CSR ops, `FENCE`, `WFI`, and NOPs.
@@ -218,7 +218,7 @@ The testbench [`tb_memory.v`](file:///C:/Users/prakh/.gemini/antigravity/scratch
 7. **Synchronous Retirement & Load-Use + Branch Flush (`LW -> BEQ`)**:
    - Verifies complete retirement tracking across 10 stores, 14 loads, 1 branch, and 0 flushed retires (**PASS**).
    - `LW x27` followed immediately by `BEQ x27, x1` verifies load-use stall + synchronous OpenRAM/Wishbone wait-state + branch flush interaction (**PASS**).
-
+ 
 ### Execution Summary:
 All unit and Phase 1–2 test suites execute cleanly via `sim\run_sim.bat` (`iverilog -Wall` with 0 warnings):
 - **ALU Unit Test (`tb_alu`)**: 14 check calls passed, 0 errors.
