@@ -225,3 +225,4 @@ All unit and Phase 1–2 test suites execute cleanly via `sim\run_sim.bat` (`ive
 - **Regfile Unit Test (`tb_regfile`)**: 3 test blocks passed, 0 errors.
 - **Phase 1 Datapath Suite (`tb_datapath`)**: 17/17 checks passed, 0 errors.
 - **Phase 2 Memory Suite (`tb_memory`)**: 15/15 checks passed, 0 errors.
+ 
