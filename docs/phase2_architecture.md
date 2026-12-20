@@ -1,6 +1,6 @@
 # Phase 2 Architecture: Memory System & Load-Use Hazard Interlocking
 
-## 1. System Overview
+## 1. System Overview 
 
 Phase 2 builds the complete memory subsystem and integrates it into the in-order 5-stage RV32I pipeline developed in Phase 1. This phase connects the CPU pipeline to dual 1KB SkyWater 130nm OpenRAM blocks (`sky130_sram_1kbyte_1rw1r_32x256_8`) via a standardized Wishbone B4 interconnect, implements the Load-Store Unit (LSU) in the MEM stage with hardware misaligned address detection, and adds the load-use hazard interlock to the pipeline control logic.
 
