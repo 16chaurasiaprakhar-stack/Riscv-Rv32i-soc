@@ -125,7 +125,7 @@ We have created and verified **9 Phase 5 preparation files** on Windows with **z
    Copy `openlane/` and `scripts/*phase5*.sh` to NIELIT Ubuntu `~/Desktop/New Folder/rv32i_core` and run:
    ```bash
    cd "$HOME/Desktop/New Folder/rv32i_core"
-   bash scripts/phase5_gate0_check.sh | tee gate0.log
+   bash scripts/phase5_gate0_check.sh | tee gate0.log 
    bash scripts/phase5_synth_check.sh | tee gate1_synth.log
    ```
 2. **Gate 2 — Calibrated Config & Floorplan:** Lock `openlane/config.tcl` (or `config.json` if OpenLane 2) and `openlane/floorplan/macro_placement.cfg` using measured Yosys standard-cell area and verified Sky130 dual-port 1RW1R `.lef`/`.lib`/`.gds`.
