@@ -1,6 +1,6 @@
 # `rv32i_core` Master Study Guide — Phases 1 to Pre-Phase 5
 
-> **Purpose:** Complete study reference covering what this project is, how each phase was designed and verified, what bugs and environment issues were solved, where the project stands today, and what remains for Phase 5 (RTL-to-GDSII) and Phase 6 (packaging).
+> **Purpose:** Complete study reference covering what this project is, how each phase was designed and verified, what bugs and environment issues were solved, where the project stands today, and what remains for Phase 5 (RTL-to-GDSII) and Phase 6 (packaging). 
 
 ---
 
