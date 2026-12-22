@@ -99,7 +99,7 @@ We are building and physically signing off a **5-stage in-order RISC-V `RV32IZic
 
 ---
 
-## 3. Where We Are Right Now: Pre-Phase-5 / Phase 5 Prep
+## 3. Where We Are Right Now: Pre-Phase-5 / Phase 5 Prep 
 
 We have created and verified **9 Phase 5 preparation files** on Windows with **zero edits** to `rtl/`, `tb/`, `sw/`, or `arch_test/`, incorporating every lesson learned from your earlier `soc_subsystem_sky130` and `async_fifo` flows:
 
