@@ -54,7 +54,7 @@ We are building and physically signing off a **5-stage in-order RISC-V `RV32IZic
   `mstatus` (`0x300`), `misa` (`0x301` = `0x40000100`), `mie` (`0x304`), `mtvec` (`0x305` Direct mode), `mscratch` (`0x340`), `mepc` (`0x341`), `mcause` (`0x342`), `mtval` (`0x343`), `mip` (`0x344`).
 * **Stage-Precise Trap Detection (Exceptions beat Interrupts, L3):**
   1. **ID:** Illegal instruction (`cause 2`), `ECALL` (`cause 11`), `EBREAK` (`cause 3`).
-  2. **EX:** Instruction address misaligned (`cause 0`).
+  2. **EX:** Instruction address misaligned (`cause 0`). 
   3. **MEM:** Load/Store misaligned (`cause 4`/`6`, prioritized over Load/Store Access Fault `cause 5`/`7`).
   4. **WB:** CLINT Timer IRQ (`0x8000_0007`, `mtime >= mtimecmp`) sampled when `wb_valid && mstatus.MIE && mie.MTIE && mip.MTIP && !wb_csr_we && !sync_trap && !mret`. Completing WB instruction retires normally and `mepc` latches `wb_next_pc` (including taken branch/`JAL`/`JALR` targets).
 * **Mandatory Hardware Rules:**
