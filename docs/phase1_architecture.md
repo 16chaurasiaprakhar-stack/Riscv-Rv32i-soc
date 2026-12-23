@@ -93,7 +93,7 @@ flowchart TD
 
 ---
 
-## 2. File-by-File Technical Reference
+## 2. File-by-File Technical Reference 
 
 ### 1. Global Definitions: [`rv32i_defs.vh`](file:///C:/Users/prakh/.gemini/antigravity/scratch/rv32i_core/rtl/rv32i_defs.vh)
 * **Purpose:** Centralized repository for all architectural constants, opcodes, ALU select codes, branch condition codes, and forwarding states.
