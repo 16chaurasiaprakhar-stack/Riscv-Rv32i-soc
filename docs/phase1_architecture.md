@@ -10,7 +10,7 @@ The Phase 1 design implements a classical 5-stage in-order RISC-V RV32I pipeline
 2. **ID (Instruction Decode):** Instruction parsing, 32×32-bit register file read, immediate sign-extension, and hazard interlock detection.
 3. **EX (Execute):** Full ALU arithmetic/logical operations, branch condition evaluation, operand forwarding multiplexing ($EX/MEM$ and $MEM/WB$), and branch target calculation. 
 4. **MEM (Memory Access):** Data memory read/write staging and byte/halfword masking control (prepared for Wishbone B4).
-5. **WB (Writeback):** Result selection (ALU vs. Memory vs. PC+4 for jumps) and register file commit.
+5. **WB (Writeback):** Result selection (ALU vs. Memory vs. PC+4 for jumps) and register file commit. 
 
 ```mermaid
 flowchart TD
