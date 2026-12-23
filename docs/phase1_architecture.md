@@ -3,7 +3,7 @@
 
 ---
 
-## 1. System Architecture Overview
+## 1. System Architecture Overview 
 
 The Phase 1 design implements a classical 5-stage in-order RISC-V RV32I pipeline consisting of:
 1. **IF (Instruction Fetch):** Program Counter generation, sequential increment ($PC+4$), branch/jump redirection, and instruction memory access.
