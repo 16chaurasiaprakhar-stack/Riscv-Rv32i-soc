@@ -3,12 +3,12 @@
 
 ---
 
-## 1. System Architecture Overview 
+## 1. System Architecture Overview
 
 The Phase 1 design implements a classical 5-stage in-order RISC-V RV32I pipeline consisting of:
 1. **IF (Instruction Fetch):** Program Counter generation, sequential increment ($PC+4$), branch/jump redirection, and instruction memory access.
 2. **ID (Instruction Decode):** Instruction parsing, 32×32-bit register file read, immediate sign-extension, and hazard interlock detection.
-3. **EX (Execute):** Full ALU arithmetic/logical operations, branch condition evaluation, operand forwarding multiplexing ($EX/MEM$ and $MEM/WB$), and branch target calculation.
+3. **EX (Execute):** Full ALU arithmetic/logical operations, branch condition evaluation, operand forwarding multiplexing ($EX/MEM$ and $MEM/WB$), and branch target calculation. 
 4. **MEM (Memory Access):** Data memory read/write staging and byte/halfword masking control (prepared for Wishbone B4).
 5. **WB (Writeback):** Result selection (ALU vs. Memory vs. PC+4 for jumps) and register file commit.
 
@@ -93,7 +93,7 @@ flowchart TD
 
 ---
 
-## 2. File-by-File Technical Reference 
+## 2. File-by-File Technical Reference
 
 ### 1. Global Definitions: [`rv32i_defs.vh`](file:///C:/Users/prakh/.gemini/antigravity/scratch/rv32i_core/rtl/rv32i_defs.vh)
 * **Purpose:** Centralized repository for all architectural constants, opcodes, ALU select codes, branch condition codes, and forwarding states.
@@ -270,4 +270,4 @@ The table below outlines how signals route between the physical modules across e
   - `FENCE` and `WFI` non-trapping NOP execution.
   - Complete `retire_valid_o` coverage across GPR writes (21), branches (3), stores (1), `rd=x0` instructions (2), `FENCE` (1), `WFI` (1), and 0 flushed retires.
   - `LW -> BEQ` load-use stall combined with branch flush under synchronous memory timing.
-* **[`run_sim.bat`](file:///C:/Users/prakh/.gemini/antigravity/scratch/rv32i_core/sim/run_sim.bat):** Automated build and execution batch script. Compiles all 5 suites (`tb_alu`, `tb_regfile`, `tb_datapath`, `tb_memory`, `tb_traps`) with `iverilog -Wall` and executes them in Icarus Verilog (`vvp`). 
+* **[`run_sim.bat`](file:///C:/Users/prakh/.gemini/antigravity/scratch/rv32i_core/sim/run_sim.bat):** Automated build and execution batch script. Compiles all 5 suites (`tb_alu`, `tb_regfile`, `tb_datapath`, `tb_memory`, `tb_traps`) with `iverilog -Wall` and executes them in Icarus Verilog (`vvp`).
