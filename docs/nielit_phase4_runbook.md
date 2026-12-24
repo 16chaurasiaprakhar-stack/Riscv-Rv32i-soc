@@ -120,7 +120,7 @@ bash scripts/run_coverage.sh
 
 ---
 
-## 4. Wrapper Script Note (`scripts/run_phase4_linux.sh`)
+## 4. Wrapper Script Note (`scripts/run_phase4_linux.sh`) 
 
 `scripts/run_phase4_linux.sh` now wraps the modular pipeline (`make -C sw`, `scripts/lockstep_compare.py --run-spike`, `arch_test/run_arch_tests.py --with-ref auto`, and `scripts/run_coverage.sh` when `verilator_coverage` is available). You can run either `bash scripts/run_phase4_linux.sh` or Steps A–E individually above.
 
