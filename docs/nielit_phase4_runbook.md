@@ -89,7 +89,7 @@ python3 scripts/lockstep_compare.py --run-spike
   python3 scripts/lockstep_compare.py --wait-states 2
   ```
 
-### Step D — Clone `riscv-arch-test` & Run RISCOF with Reference Signatures 
+### Step D — Clone `riscv-arch-test` & Run RISCOF with Reference Signatures  
 
 ```bash
 bash arch_test/setup_nielit_linux.sh
