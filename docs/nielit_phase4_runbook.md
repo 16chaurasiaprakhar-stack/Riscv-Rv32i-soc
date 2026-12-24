@@ -141,3 +141,4 @@ All Windows-executable checks were re-run after final updates and passed with ze
 - `sim/run_sim.bat` (`[1/7]`–`[7/7]`): **7/7 PASS** (`tb_fuzzer`: `11,649` cycles, `5,738` retired, `244` traps, `0` errors).
 - `scripts/lockstep_compare.py`: **11/11 PASS** (`128,078` cycles, `77,199` reported retired, avg CPI `1.6591`; `10_clint_timer_irq` includes Case 6a/6b branch+JALR IRQ `mepc` checks; `7` timer IRQs + `1` L3; parser `--self-test` PASS).
 - `arch_test/run_arch_tests.py`: **76/76 halted cleanly (`tohost=0x00000001`)** — `38/38` `rv32i_m/I`, `22/22` `rv32i_m/hints`, `16/16` `rv32i_m/privilege` (`133,607` cycles, `15,748` valid hex signature words; `ref_mode=none` pending NIELIT Linux Spike/Sail).
+ 
