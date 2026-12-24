@@ -6,7 +6,7 @@ All shell scripts and `sw/Makefile` were verified to use **pure LF (`CRLF=0`)** 
 
 ---
 
-## 1. Prerequisites on NIELIT Linux
+## 1. Prerequisites on NIELIT Linux 
 
 Verify required tools on `PATH`:
 
