@@ -24,7 +24,7 @@ python3 -m pip install --user --no-deps riscv-config riscv-isac riscof
 
 ---
 
-## 2. Clone / Copy Workspace & `0x8000_0000` Phase 4 Memory Map
+## 2. Clone / Copy Workspace & `0x8000_0000` Phase 4 Memory Map 
 
 ```bash
 git clone <repo-url> rv32i_core
