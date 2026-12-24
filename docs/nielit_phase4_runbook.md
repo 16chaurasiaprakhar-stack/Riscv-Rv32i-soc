@@ -1,4 +1,4 @@
-# Phase 4 NIELIT Linux Verification Runbook (`rv32i_core`) 
+# Phase 4 NIELIT Linux Verification Runbook (`rv32i_core`)  
   
 This runbook documents the exact commands to execute and complete Phase 4 verification (Icarus regression, RV32I+Zicsr C/ASM compilation, live Spike bit-exact lockstep, RISCOF `riscv-arch-test` reference signature diffing, and Verilator RTL line coverage) on the **NIELIT Ubuntu Linux** server.
 
