@@ -21,7 +21,7 @@ flowchart LR
     WBX -- "0x0000_0000..03FF (S0 Port 0)" --> IMEM
     WBX -- "0x0001_0000..03FF (S1)" --> DMEM["u_dmem_sram (wb_sram_adapter + 1KB OpenRAM)"]
     WBX -- "0xF000_0000..000F (S2)" --> CLINT["u_clint (mtime / mtimecmp)"]
-    WBX -. "S2 Diagnostic Tap" .-> EXT["ext_wb_*"]
+    WBX -. "S2 Diagnostic Tap" .-> EXT["ext_wb_*"] 
     CLINT -- "timer_irq_o" --> WB
 ```
 
