@@ -9,7 +9,7 @@
 **`rv32i_soc_top`** is a complete, silicon-targeted **5-stage in-order RISC-V `RV32IZicsr` System-on-Chip (SoC)** implemented in synthesizable Verilog, functionally verified against official RISC-V architectural references (**Spike** and **RISCOF `riscv-arch-test`**), and taken through full **RTL-to-GDSII** physical implementation on **SkyWater 130nm (`sky130A`)** CMOS using **OpenLane `1.0.2`**.
 
 ```mermaid
-flowchart LR
+flowchart LR 
     subgraph Core["rv32i_core (5-Stage Pipeline)"]
         IF["IF: PC + Skid"] --> ID["ID: Decode + RegFile (x1..x31) + Hazard"]
         ID --> EX["EX: ALU + Branch + Forwarding"]
