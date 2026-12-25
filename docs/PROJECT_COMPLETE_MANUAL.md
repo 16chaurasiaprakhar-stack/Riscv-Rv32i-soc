@@ -4,7 +4,7 @@
 
 ---
 
-## 1. System Architecture Overview
+## 1. System Architecture Overview 
 
 **`rv32i_soc_top`** is a complete, silicon-targeted **5-stage in-order RISC-V `RV32IZicsr` System-on-Chip (SoC)** implemented in synthesizable Verilog, functionally verified against official RISC-V architectural references (**Spike** and **RISCOF `riscv-arch-test`**), and taken through full **RTL-to-GDSII** physical implementation on **SkyWater 130nm (`sky130A`)** CMOS using **OpenLane `1.0.2`**.
 
