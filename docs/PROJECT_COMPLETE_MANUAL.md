@@ -59,7 +59,7 @@ flowchart LR
 - Enforced **Rule F3** in [`rtl/load_store_unit.v`](../rtl/load_store_unit.v) to gate `dmem_we_o`/`dmem_re_o` low on misaligned accesses before SRAM writes occur.
 - **Verification:** `tb_memory` (`15/15` checks, `0` errors).
 
-### Phase 3 — Machine-Mode CSRs, Precise Traps & CLINT Timer
+### Phase 3 — Machine-Mode CSRs, Precise Traps & CLINT Timer 
 - Fixed interrupt `mepc` (**BUG-01**) to latch `wb_next_pc` (including taken `branch`/`JAL`/`JALR` targets) when a valid instruction retires into an enabled timer interrupt.
 - Fixed `retire_valid_o` (**BUG-03**) to assert on all non-trapping committed instructions (`wb_valid && !wb_trap_valid`).
 - Decoded `FENCE` and `WFI` (**BUG-04**) as valid non-trapping NOPs.
