@@ -119,7 +119,7 @@ This base-layer view shows all **`108,699` physical cells** (`39,600` decaps, `1
 | **Standalone 3-Corner OpenSTA `3.1.0`** | SS Setup WNS `+0.893 ns` (`MET`), FF Hold WNS `+0.175 ns` (`MET`), **Est. SS Fmax = `22.17 MHz`** (`min period = 45.107 ns`) | **PASS** *(TT SRAM `.lib` proxy)* |
 | **PDN & Static IR Drop (`37-irdrop.log`)** | All `vccd1` (`17,911` nodes) & `vssd1` (`17,964` nodes) stripes connected; worst IR drop `3.10 mV` / `3.06 mV` | **PASS** *(checkerboard VSRC)* |
 | **Post-Edit Phase 4 Regression** | `7/7` Icarus suites, `11/11` Spike lockstep, `76/76` RISCOF, `97.20%` (`764/786`) Verilator coverage | **PASS** |
-| **Documented Non-Blocking Warnings** | `11` `met1` side-area antennas (`44-antenna_violators.rpt`), `32` `max_slew` / `30` `max_cap` on OpenRAM `.lib` macro pins (`0` on stdcells), `12` constant-tied unconstrained endpoints, `767` abstract-LEF Magic DRC counts (`741` `nwell.4` + `26` SRAM-internal `met3.3d`, **`0` top-level `met3.3d`**) | **DOCUMENTED** |
+| **Documented Non-Blocking Warnings** | `11` `met1` side-area antennas (`44-antenna_violators.rpt`), `32` `max_slew` / `30` `max_cap` on OpenRAM `.lib` macro pins (`0` on stdcells), `12` constant-tied unconstrained endpoints, `767` abstract-LEF Magic DRC counts (`741` `nwell.4` + `26` SRAM-internal `met3.3d`, **`0` top-level `met3.3d`**) | **DOCUMENTED** | 
 
 > **Engineering Conclusion:** `run_p5_5` is **LVS-clean (`0` errors), routing-DRC-clean (`0` violations), timing-closed across all corners (`22.17 MHz` Est. SS Fmax, `>= 1.07 ns` OpenLane setup margin & `>= 0.14 ns` hold margin)**, and functionally re-verified across simulation, Spike lockstep, RISCOF (`76/76`), and Verilator coverage (`97.20%`) on the final synthesis RTL.
 
