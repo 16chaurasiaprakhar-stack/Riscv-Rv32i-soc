@@ -30,7 +30,7 @@ flowchart LR
 | :--- | :--- | :--- | :--- |
 | **CPU Core** | [`rtl/rv32i_core.v`](../rtl/rv32i_core.v) (`u_core`) | `RV32IZicsr`, M-mode only, 9 CSRs | 5-stage `IF -> ID -> EX -> MEM -> WB` pipeline with `EX/MEM > MEM/WB` bypass, load-use & CSR interlocks, stage-precise exceptions, and instruction-retirement probe (`retire_*`) |
 | **Instruction SRAM** | [`rtl/sram_openram_1kb.v`](../rtl/sram_openram_1kb.v) (`u_imem_sram.u_macro`) | `0x0000_0000 - 0x0000_03FF` (`1 KB`) | `sky130_sram_1kbyte_1rw1r_32x256_8`; Port 1 dedicated to single-cycle instruction fetch; Port 0 mapped to Wishbone Slave 0 |
-| **Data SRAM** | [`rtl/wb_sram_adapter.v`](../rtl/wb_sram_adapter.v) (`u_dmem_sram.u_sram.u_macro`) | `0x0001_0000 - 0x0001_03FF` (`1 KB`) | Port 0 mapped to Wishbone Slave 1 for `LB/LH/LW/LBU/LHU/SB/SH/SW`; Port 1 tied idle (`csb1 = 1'b1`) |
+| **Data SRAM** | [`rtl/wb_sram_adapter.v`](../rtl/wb_sram_adapter.v) (`u_dmem_sram.u_sram.u_macro`) | `0x0001_0000 - 0x0001_03FF` (`1 KB`) | Port 0 mapped to Wishbone Slave 1 for `LB/LH/LW/LBU/LHU/SB/SH/SW`; Port 1 tied idle (`csb1 = 1'b1`) | 
 | **Wishbone Crossbar** | [`rtl/wb_intercon.v`](../rtl/wb_intercon.v) (`u_intercon`) | Wishbone B4 | Routes CPU master requests to S0/S1/S2; asserts synchronous `m_wb_err_o` on unmapped addresses instead of hanging `mem_stall` |
 | **CLINT Timer** | [`rtl/clint.v`](../rtl/clint.v) (`u_clint`) | `0xF000_0000 - 0xF000_000F` (`16 B`) | Memory-mapped 64-bit `mtime` and `mtimecmp` driving `timer_irq_o` (`mcause = 0x8000_0007`) |
 
