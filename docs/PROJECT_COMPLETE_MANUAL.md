@@ -81,7 +81,7 @@ flowchart LR
 
 ---
 
-## 3. Reading the Final `run_p5_5` Output & Visual GDS Walkthrough
+## 3. Reading the Final `run_p5_5` Output & Visual GDS Walkthrough 
 
 ### 3.1 GDSII Layout Inspection (`run_p5_5`)
 
