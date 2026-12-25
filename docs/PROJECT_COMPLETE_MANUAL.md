@@ -25,7 +25,7 @@ flowchart LR
     CLINT -- "timer_irq_o" --> WB
 ```
 
-### 1.1 Subsystem & Memory Map
+### 1.1 Subsystem & Memory Map 
 | Subsystem | Module / Instance | Address / Specs | Role |
 | :--- | :--- | :--- | :--- |
 | **CPU Core** | [`rtl/rv32i_core.v`](../rtl/rv32i_core.v) (`u_core`) | `RV32IZicsr`, M-mode only, 9 CSRs | 5-stage `IF -> ID -> EX -> MEM -> WB` pipeline with `EX/MEM > MEM/WB` bypass, load-use & CSR interlocks, stage-precise exceptions, and instruction-retirement probe (`retire_*`) |
