@@ -48,7 +48,7 @@ All 7 real toolchain/environment issues resolved on the NIELIT Ubuntu server are
 
 ---
 
-## 3. Phase 5: Yosys Synthesis & OpenLane `run_p5_1` → `run_p5_5` Pitfalls
+## 3. Phase 5: Yosys Synthesis & OpenLane `run_p5_1` → `run_p5_5` Pitfalls 
 
 ### 3.1 Gate 0 & Gate 1 Discoveries (Caught Before Launching P&R)
 
@@ -98,4 +98,4 @@ flowchart TD
    - **Half-Cycle SRAM Check:** Inspect macro `.lib` clock trigger edges (`falling_edge` halves available setup budget to `T/2`).
    - **Unconditional `CLOCK_PERIOD` + Full Port `.sdc`:** Override OpenLane's pre-populated `10.0` default and constrain `rst_n` with both `set_false_path -from` and `set_input_delay` to keep `check_setup` clean.
 4. **Gate 3 (Spatial Signoff Debugging):** Classify Magic `drc.rpt` coordinates against macro bounding boxes (`inside macro` vs `top-level`), inspect Netgen LVS class diffs (`decap`/`fill` mismatches = floating wells), and check `*.checks.rpt` (`stdcell` vs macro `.lib` bounds) before changing resizer margins.
-5. **Gate 4 (Closed-Loop Signoff):** If *any* RTL file changed for synthesis (`regfile.v`, `pipe_*.v`), re-run the entire functional verification pipeline (`sim/run_sim.sh`, Spike lockstep, RISCOF, Verilator coverage) before declaring tapeout signoff. 
+5. **Gate 4 (Closed-Loop Signoff):** If *any* RTL file changed for synthesis (`regfile.v`, `pipe_*.v`), re-run the entire functional verification pipeline (`sim/run_sim.sh`, Spike lockstep, RISCOF, Verilator coverage) before declaring tapeout signoff.
