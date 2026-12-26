@@ -48,7 +48,7 @@ All 7 real toolchain/environment issues resolved on the NIELIT Ubuntu server are
 
 ---
 
-## 3. Phase 5: Yosys Synthesis & OpenLane `run_p5_1` → `run_p5_5` Pitfalls 
+## 3. Phase 5: Yosys Synthesis & OpenLane `run_p5_1` → `run_p5_5` Pitfalls
 
 ### 3.1 Gate 0 & Gate 1 Discoveries (Caught Before Launching P&R)
 
