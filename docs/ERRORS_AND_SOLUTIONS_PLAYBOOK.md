@@ -85,7 +85,7 @@ All 7 real toolchain/environment issues resolved on the NIELIT Ubuntu server are
 flowchart TD
     G0["GATE 0: Host, Tool, PDK & 5 nm Macro Grid Probe"] --> G1["GATE 1: Yosys Synthesis Dry-Run & Area Calibration"]
     G1 --> G2["GATE 2: Mathematical Floorplan, Tapcell Margin & SDC Calibration"]
-    G2 --> G3["GATE 3: OpenLane P&R + Spatial Root-Cause Inspection"]
+    G2 --> G3["GATE 3: OpenLane P&R + Spatial Root-Cause Inspection"] 
     G3 --> G4["GATE 4: Independent Multi-Corner STA + Post-Edit RTL Re-Verification"]
     G1 -- "Synth/Latch Error" --> FixRTL["Fix RTL & Re-Run Sim Regression"] --> G1
     G3 -- "LVS / DRT / STA Fail" --> RootCause["Classify Coordinates/Nets Before Tuning Knobs"] --> G2
