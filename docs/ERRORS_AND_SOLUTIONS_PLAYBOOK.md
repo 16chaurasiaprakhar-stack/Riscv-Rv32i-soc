@@ -6,7 +6,7 @@ This playbook documents every RTL, verification, NIELIT Linux environment, Yosys
 
 ## 1. Phases 1–3: RTL, Bus, Hazard & Trap Bugs
 
-| ID / Phase | Symptom & Failure Mode | Root Cause | Exact Verified Fix | Verification Proof |
+| ID / Phase | Symptom & Failure Mode | Root Cause | Exact Verified Fix | Verification Proof | 
 | :--- | :--- | :--- | :--- | :--- |
 | **Phase 1 Hazard Priority** | Simultaneous stall + flush or load-use hazards risking partial pipeline updates | Unordered control signals across `IF/ID`, `ID/EX`, `EX/MEM`, `MEM/WB` | Encoded strict `if / else if` priority in [`rtl/hazard_unit.v`](../rtl/hazard_unit.v): `trap_flush_i > mem_stall_i > redirect > (load_use_hazard \|\| csr_hazard)` | [`tb/tb_datapath.v`](../tb/tb_datapath.v) (`17/17`), [`tb/tb_hazards.v`](../tb/tb_hazards.v) (`7/7`) |
 | **BUG-02 (Phase 2)** | Combinational-read RAM testbench passed while real Sky130 OpenRAM registers reads on the clock edge | `sram_openram_1kb.v` initially used combinational `assign dout0/dout1`, hiding fetch loss during `mem_stall` | Converted [`rtl/sram_openram_1kb.v`](../rtl/sram_openram_1kb.v) to 1-cycle synchronous reads and added a `hold_valid`/`hold_inst` skid buffer in [`rtl/pipe_if_id.v`](../rtl/pipe_if_id.v) | [`tb/tb_memory.v`](../tb/tb_memory.v) (`15/15`) |
