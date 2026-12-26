@@ -4,7 +4,7 @@ This playbook documents every RTL, verification, NIELIT Linux environment, Yosys
 
 ---
 
-## 1. Phases 1–3: RTL, Bus, Hazard & Trap Bugs
+## 1. Phases 1–3: RTL, Bus, Hazard & Trap Bugs 
 
 | ID / Phase | Symptom & Failure Mode | Root Cause | Exact Verified Fix | Verification Proof | 
 | :--- | :--- | :--- | :--- | :--- |
