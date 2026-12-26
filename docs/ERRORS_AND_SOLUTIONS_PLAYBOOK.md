@@ -4,9 +4,9 @@ This playbook documents every RTL, verification, NIELIT Linux environment, Yosys
 
 ---
 
-## 1. Phases 1–3: RTL, Bus, Hazard & Trap Bugs 
+## 1. Phases 1–3: RTL, Bus, Hazard & Trap Bugs
 
-| ID / Phase | Symptom & Failure Mode | Root Cause | Exact Verified Fix | Verification Proof | 
+| ID / Phase | Symptom & Failure Mode | Root Cause | Exact Verified Fix | Verification Proof |
 | :--- | :--- | :--- | :--- | :--- |
 | **Phase 1 Hazard Priority** | Simultaneous stall + flush or load-use hazards risking partial pipeline updates | Unordered control signals across `IF/ID`, `ID/EX`, `EX/MEM`, `MEM/WB` | Encoded strict `if / else if` priority in [`rtl/hazard_unit.v`](../rtl/hazard_unit.v): `trap_flush_i > mem_stall_i > redirect > (load_use_hazard \|\| csr_hazard)` | [`tb/tb_datapath.v`](../tb/tb_datapath.v) (`17/17`), [`tb/tb_hazards.v`](../tb/tb_hazards.v) (`7/7`) |
 | **BUG-02 (Phase 2)** | Combinational-read RAM testbench passed while real Sky130 OpenRAM registers reads on the clock edge | `sram_openram_1kb.v` initially used combinational `assign dout0/dout1`, hiding fetch loss during `mem_stall` | Converted [`rtl/sram_openram_1kb.v`](../rtl/sram_openram_1kb.v) to 1-cycle synchronous reads and added a `hold_valid`/`hold_inst` skid buffer in [`rtl/pipe_if_id.v`](../rtl/pipe_if_id.v) | [`tb/tb_memory.v`](../tb/tb_memory.v) (`15/15`) |
@@ -88,7 +88,7 @@ flowchart TD
     G2 --> G3["GATE 3: OpenLane P&R + Spatial Root-Cause Inspection"]
     G3 --> G4["GATE 4: Independent Multi-Corner STA + Post-Edit RTL Re-Verification"]
     G1 -- "Synth/Latch Error" --> FixRTL["Fix RTL & Re-Run Sim Regression"] --> G1
-    G3 -- "LVS / DRT / STA Fail" --> RootCause["Classify Coordinates/Nets Before Tuning Knobs"] --> G2
+    G3 -- "LVS / DRT / STA Fail" --> RootCause["Classify Coordinates/Nets Before Tuning Knobs"] --> G2 
 ```
 
 1. **Gate 0 ([`phase5_gate0_check.sh`](../scripts/phase5_gate0_check.sh)):** Probe EDA binaries (`openlane`, `yosys`, `sta`), locate `.lef`/`.lib`/`.gds` (verify if SS/FF macro `.lib` exist), verify power pin names (`vccd1`/`vssd1`), and assert `100%` of macro LEF coordinates align to `0.005 um`.
