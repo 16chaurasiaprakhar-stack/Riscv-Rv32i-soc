@@ -24,7 +24,7 @@ Independently ran `riscv32-esp-elf-readelf -h -r -S`, `riscv32-esp-elf-objdump -
 - **Disassembly Mnemonic & Extension Audit (`objdump -d`):**
   - **0** 16-bit compressed (`C`) instructions, **0** `M`-extension (`mul`/`div`/`rem`) instructions, **0** unsupported CSRs, and **0** Espressif vendor (`esp.*` / `xqci*`) instructions across all 11 ELFs (`07_binsearch_lut.elf` emits standard `zext.b` = `andi a0, a1, 255`; `09_trap_suite.elf` contains 2 intentional `.word 0x00000000`/`0xffffffff` illegal-instruction test words at `0x274`/`0x278`; `05_matmul_4x4.elf` links pure-RV32I `__mulsi3` at `0x384`).
 - `sw/Makefile` is cross-platform (`ifeq ($(OS),Windows_NT)`, pure LF, `CRLF=0`) and enforces `-march=rv32i_zicsr_zifencei -mabi=ilp32 -Wl,--no-relax` so `libgcc.a` pulls the RV32I multilib.
- 
+
 ---
 
 ## 2. Startup, Linker & `0x8000_0000` Memory-Map Audit (`sw/crt0.S`, `sw/link.ld`, `rtl/rv32i_core.v`)
@@ -67,3 +67,4 @@ Independently ran `riscv32-esp-elf-readelf -h -r -S`, `riscv32-esp-elf-objdump -
 - **`sim/run_sim.bat` (`[1/7]`–`[7/7]`):** **7/7 PASS** (`tb_alu`, `tb_regfile`, `tb_datapath`, `tb_memory`, `tb_traps` 20/20, `tb_hazards` 7/7, `tb_fuzzer` 11,649 cycles / 5,738 retired / 244 traps / 0 errors) — confirms default `RESET_PC = 32'h0000_0000` preserves Phases 1–3 with zero regressions.
 - **`scripts/lockstep_compare.py` (`WAIT_STATES=0`):** `[SELF-TEST PASS]`, **11/11 PASS** (`128,078` cycles, `77,199` retired, avg CPI `1.6591`, `5,889` branch flushes, `235` L1 simultaneous EX+MEM fwd, `1,725` load-use stalls, `7` timer IRQs `irq_wb=7` with `to_commit=[0..9]` / `to_isr_retire=[6..15]`, `1` L3 exception-beats-IRQ).
 - **`arch_test/run_arch_tests.py`:** **76/76 executed & halted cleanly (`tohost=0x00000001`)** at `0x8000_0000` — `rv32i_m/I` (`38/38`), `rv32i_m/hints` (`22/22`), `rv32i_m/privilege` (`16/16`), `133,607` cycles, `15,748` signature words, `0` `bad0dad0` aborts (`ref_mode=none` on Windows).
+ 
