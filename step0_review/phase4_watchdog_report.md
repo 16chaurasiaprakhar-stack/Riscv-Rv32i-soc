@@ -61,7 +61,7 @@ Independently ran `riscv32-esp-elf-readelf -h -r -S`, `riscv32-esp-elf-objdump -
 
 ---
 
-## 4. Independent Re-Execution Results (Windows Baseline at `0x8000_0000`) 
+## 4. Independent Re-Execution Results (Windows Baseline at `0x8000_0000`)
 
 - **`sw/` (`mingw32-make clean all`):** **11/11** built cleanly at `0x8000_0000` (`tohost=0x8001xxxx`, `0` C/M/vendor leaks), including `10_clint_timer_irq.S` Case 6a/6b.
 - **`sim/run_sim.bat` (`[1/7]`–`[7/7]`):** **7/7 PASS** (`tb_alu`, `tb_regfile`, `tb_datapath`, `tb_memory`, `tb_traps` 20/20, `tb_hazards` 7/7, `tb_fuzzer` 11,649 cycles / 5,738 retired / 244 traps / 0 errors) — confirms default `RESET_PC = 32'h0000_0000` preserves Phases 1–3 with zero regressions.
