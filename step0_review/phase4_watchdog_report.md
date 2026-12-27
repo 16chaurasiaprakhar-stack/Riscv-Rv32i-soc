@@ -16,7 +16,7 @@
 
 ## 1. Compiler, `libgcc`, ELF Header & Relocation Audit (`sw/build/*.elf`)
 
-Independently ran `riscv32-esp-elf-readelf -h -r -S`, `riscv32-esp-elf-objdump -d`, and `riscv32-esp-elf-nm -n` across all 11 compiled ELFs (plus `readelf -h -r` on `sw/build/crt0.o`): 
+Independently ran `riscv32-esp-elf-readelf -h -r -S`, `riscv32-esp-elf-objdump -d`, and `riscv32-esp-elf-nm -n` across all 11 compiled ELFs (plus `readelf -h -r` on `sw/build/crt0.o`):
 
 - **ELF Header & Relocation Verification (`readelf -h -r -S`):**
   - All 11 ELFs: `Class: ELF32`, `Data: 2's complement, little endian`, `Machine: RISC-V`, `Flags: 0x0` (standard RV32I soft-float ABI; no RVC/E/float flags), static executable (`There are no relocations in this file`).
@@ -24,7 +24,7 @@ Independently ran `riscv32-esp-elf-readelf -h -r -S`, `riscv32-esp-elf-objdump -
 - **Disassembly Mnemonic & Extension Audit (`objdump -d`):**
   - **0** 16-bit compressed (`C`) instructions, **0** `M`-extension (`mul`/`div`/`rem`) instructions, **0** unsupported CSRs, and **0** Espressif vendor (`esp.*` / `xqci*`) instructions across all 11 ELFs (`07_binsearch_lut.elf` emits standard `zext.b` = `andi a0, a1, 255`; `09_trap_suite.elf` contains 2 intentional `.word 0x00000000`/`0xffffffff` illegal-instruction test words at `0x274`/`0x278`; `05_matmul_4x4.elf` links pure-RV32I `__mulsi3` at `0x384`).
 - `sw/Makefile` is cross-platform (`ifeq ($(OS),Windows_NT)`, pure LF, `CRLF=0`) and enforces `-march=rv32i_zicsr_zifencei -mabi=ilp32 -Wl,--no-relax` so `libgcc.a` pulls the RV32I multilib.
-
+ 
 ---
 
 ## 2. Startup, Linker & `0x8000_0000` Memory-Map Audit (`sw/crt0.S`, `sw/link.ld`, `rtl/rv32i_core.v`)
