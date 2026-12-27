@@ -3,7 +3,7 @@
 **Reviewer:** `p4-reviewer` (independent watchdog)  
 **Scope:** Independent verification of Phase 4 deliverables (`sw/*`, `tb/tb_lockstep.v`, `tb/cov_monitor.v`, `tb/tb_arch_test.v`, `tb/sim_main_cov.cpp`, `scripts/lockstep_compare.py`, `scripts/run_coverage.sh`, `scripts/run_phase4_linux.sh`, `arch_test/*`) and Choice B RTL/testbench updates (`rtl/rv32i_defs.vh`, `rtl/decoder.v`, `rtl/csr_file.v`, `rtl/pipe_id_ex.v`, `rtl/pipe_ex_mem.v`, `rtl/pipe_mem_wb.v`, `rtl/rv32i_core.v`, `tb/tb_traps.v`). Zero workspace RTL/TB/SW/script files were modified by `p4-reviewer`.
 
---- 
+---
 
 ## Executive Verdict
 
@@ -12,9 +12,9 @@
 - **What Is Proven on Windows:** All 11 C/ASM programs pass self-checks + `tohost == 1` under Icarus Verilog (`WAIT_STATES=0` and `WAIT_STATES=2`); all 76 `riscv-arch-test` cases across `I` (38), `hints` (22), and `privilege` (16) execute and halt cleanly at `tohost == 1` with valid 32-bit hex signatures; all 7 suites in `sim/run_sim.bat` pass with 0 errors.
 - **What Remains Pending NIELIT Linux:** Live Spike `--log-commits` trace comparison (`01`–`09`, `11`), RISCOF reference signature comparison (`sail_cSim` / `spike_ref`), and Verilator RTL line coverage (`scripts/run_coverage.sh`), because `spike` and `verilator` are absent on this Windows host. (`10_clint_timer_irq` is excluded from Spike oracle comparison per Blueprint Section 12 **L7**.)
 
---- 
+---
 
-## 1. Compiler, `libgcc`, ELF Header & Relocation Audit (`sw/build/*.elf`)
+## 1. Compiler, `libgcc`, ELF Header & Relocation Audit (`sw/build/*.elf`) 
 
 Independently ran `riscv32-esp-elf-readelf -h -r -S`, `riscv32-esp-elf-objdump -d`, and `riscv32-esp-elf-nm -n` across all 11 compiled ELFs (plus `readelf -h -r` on `sw/build/crt0.o`):
 
