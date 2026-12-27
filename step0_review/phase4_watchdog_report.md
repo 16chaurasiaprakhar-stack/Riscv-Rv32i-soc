@@ -3,7 +3,7 @@
 **Reviewer:** `p4-reviewer` (independent watchdog)  
 **Scope:** Independent verification of Phase 4 deliverables (`sw/*`, `tb/tb_lockstep.v`, `tb/cov_monitor.v`, `tb/tb_arch_test.v`, `tb/sim_main_cov.cpp`, `scripts/lockstep_compare.py`, `scripts/run_coverage.sh`, `scripts/run_phase4_linux.sh`, `arch_test/*`) and Choice B RTL/testbench updates (`rtl/rv32i_defs.vh`, `rtl/decoder.v`, `rtl/csr_file.v`, `rtl/pipe_id_ex.v`, `rtl/pipe_ex_mem.v`, `rtl/pipe_mem_wb.v`, `rtl/rv32i_core.v`, `tb/tb_traps.v`). Zero workspace RTL/TB/SW/script files were modified by `p4-reviewer`.
 
----
+--- 
 
 ## Executive Verdict
 
