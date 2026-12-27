@@ -14,9 +14,9 @@
 
 ---
 
-## 1. Compiler, `libgcc`, ELF Header & Relocation Audit (`sw/build/*.elf`) 
+## 1. Compiler, `libgcc`, ELF Header & Relocation Audit (`sw/build/*.elf`)
 
-Independently ran `riscv32-esp-elf-readelf -h -r -S`, `riscv32-esp-elf-objdump -d`, and `riscv32-esp-elf-nm -n` across all 11 compiled ELFs (plus `readelf -h -r` on `sw/build/crt0.o`):
+Independently ran `riscv32-esp-elf-readelf -h -r -S`, `riscv32-esp-elf-objdump -d`, and `riscv32-esp-elf-nm -n` across all 11 compiled ELFs (plus `readelf -h -r` on `sw/build/crt0.o`): 
 
 - **ELF Header & Relocation Verification (`readelf -h -r -S`):**
   - All 11 ELFs: `Class: ELF32`, `Data: 2's complement, little endian`, `Machine: RISC-V`, `Flags: 0x0` (standard RV32I soft-float ABI; no RVC/E/float flags), static executable (`There are no relocations in this file`).
