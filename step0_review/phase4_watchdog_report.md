@@ -60,11 +60,11 @@ Independently ran `riscv32-esp-elf-readelf -h -r -S`, `riscv32-esp-elf-objdump -
   - Not recommended directly due to 4 bugs vs the modular scripts: (1) line `254` looks up `riscof/Templates/setup/spike` which does not exist in `riscof 1.25.3`; (2) lines `226-231` omit `--priv=m` and still pass old `-m0x00000000:0x20000 --pc=0x0` instead of `0x8000_0000`; (3) lines `315-483` use a 0-cycle `dmem_ack_i`, old `0x0000_0000` addresses, and stub CLINT instead of `tb/sim_main_cov.cpp` + `rtl/clint.v`. Use the modular commands in `docs/nielit_phase4_runbook.md`.
 
 ---
-
+ 
 ## 4. Independent Re-Execution Results (Windows Baseline at `0x8000_0000`)
 
 - **`sw/` (`mingw32-make clean all`):** **11/11** built cleanly at `0x8000_0000` (`tohost=0x8001xxxx`, `0` C/M/vendor leaks), including `10_clint_timer_irq.S` Case 6a/6b.
 - **`sim/run_sim.bat` (`[1/7]`–`[7/7]`):** **7/7 PASS** (`tb_alu`, `tb_regfile`, `tb_datapath`, `tb_memory`, `tb_traps` 20/20, `tb_hazards` 7/7, `tb_fuzzer` 11,649 cycles / 5,738 retired / 244 traps / 0 errors) — confirms default `RESET_PC = 32'h0000_0000` preserves Phases 1–3 with zero regressions.
 - **`scripts/lockstep_compare.py` (`WAIT_STATES=0`):** `[SELF-TEST PASS]`, **11/11 PASS** (`128,078` cycles, `77,199` retired, avg CPI `1.6591`, `5,889` branch flushes, `235` L1 simultaneous EX+MEM fwd, `1,725` load-use stalls, `7` timer IRQs `irq_wb=7` with `to_commit=[0..9]` / `to_isr_retire=[6..15]`, `1` L3 exception-beats-IRQ).
 - **`arch_test/run_arch_tests.py`:** **76/76 executed & halted cleanly (`tohost=0x00000001`)** at `0x8000_0000` — `rv32i_m/I` (`38/38`), `rv32i_m/hints` (`22/22`), `rv32i_m/privilege` (`16/16`), `133,607` cycles, `15,748` signature words, `0` `bad0dad0` aborts (`ref_mode=none` on Windows).
- 
+
