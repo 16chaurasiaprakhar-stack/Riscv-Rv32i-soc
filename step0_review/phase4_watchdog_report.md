@@ -12,7 +12,7 @@
 - **What Is Proven on Windows:** All 11 C/ASM programs pass self-checks + `tohost == 1` under Icarus Verilog (`WAIT_STATES=0` and `WAIT_STATES=2`); all 76 `riscv-arch-test` cases across `I` (38), `hints` (22), and `privilege` (16) execute and halt cleanly at `tohost == 1` with valid 32-bit hex signatures; all 7 suites in `sim/run_sim.bat` pass with 0 errors.
 - **What Remains Pending NIELIT Linux:** Live Spike `--log-commits` trace comparison (`01`–`09`, `11`), RISCOF reference signature comparison (`sail_cSim` / `spike_ref`), and Verilator RTL line coverage (`scripts/run_coverage.sh`), because `spike` and `verilator` are absent on this Windows host. (`10_clint_timer_irq` is excluded from Spike oracle comparison per Blueprint Section 12 **L7**.)
 
----
+--- 
 
 ## 1. Compiler, `libgcc`, ELF Header & Relocation Audit (`sw/build/*.elf`)
 
