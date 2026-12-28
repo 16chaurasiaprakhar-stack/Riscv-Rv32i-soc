@@ -468,7 +468,7 @@ Pre-fix: 70 lines | Current: 88 lines | +21 / -3 | Total diff lines: 71
              // Control hazard: flush mispredicted / trailing instructions
              flush_if_id_o  = 1'b1;
 ```
-
+ 
 ### 8. `rtl/rv32i_core.v`
 
 Pre-fix: 639 lines | Current: 686 lines | +74 / -27 | Total diff lines: 316
