@@ -88,7 +88,7 @@ Pre-fix: 45 lines | Current: 52 lines | +20 / -13 | Total diff lines: 59
 +                if (wmask0[0]) mem[addr0][ 7: 0] <= din0[ 7: 0];
 +                if (wmask0[1]) mem[addr0][15: 8] <= din0[15: 8];
 +                if (wmask0[2]) mem[addr0][23:16] <= din0[23:16];
-+                if (wmask0[3]) mem[addr0][31:24] <= din0[31:24];
++                if (wmask0[3]) mem[addr0][31:24] <= din0[31:24]; 
 +            end else begin
 +                dout0 <= mem[addr0];
 +            end
