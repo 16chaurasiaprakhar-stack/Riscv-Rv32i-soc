@@ -47,7 +47,7 @@
 ### 1. `rtl/sram_openram_1kb.v`
 
 Pre-fix: 45 lines | Current: 52 lines | +20 / -13 | Total diff lines: 59
-
+ 
 ```diff
 --- pre_fix_snapshot/rtl/sram_openram_1kb.v
 +++ current/rtl/sram_openram_1kb.v
