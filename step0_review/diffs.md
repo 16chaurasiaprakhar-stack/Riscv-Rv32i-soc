@@ -108,7 +108,7 @@ Pre-fix: 45 lines | Current: 52 lines | +20 / -13 | Total diff lines: 59
 +    end
  
  endmodule
-```
+``` 
 
 ### 2. `rtl/wb_sram_adapter.v`
 
@@ -1709,5 +1709,3 @@ Pre-fix: 189 lines | Current: 298 lines | +169 / -60 | Total diff lines: 337
          $display("------------------------------------------------------------");
  
 ```
-
- 
