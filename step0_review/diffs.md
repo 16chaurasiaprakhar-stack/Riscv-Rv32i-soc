@@ -133,7 +133,7 @@ Pre-fix: 46 lines | Current: 53 lines | +10 / -3 | Total diff lines: 31
 @@ -40,7 +40,14 @@
          .dout1()
      );
- 
+  
 +    always @(posedge wb_clk_i or negedge wb_rst_n_i) begin
 +        if (!wb_rst_n_i) begin
 +            wb_ack_o <= 1'b0;
