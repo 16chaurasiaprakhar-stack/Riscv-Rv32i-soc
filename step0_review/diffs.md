@@ -754,7 +754,7 @@ Pre-fix: 639 lines | Current: 686 lines | +74 / -27 | Total diff lines: 316
 +        .inst_i(mem_inst),
 +        .next_pc_i(mem_next_pc),
          .alu_result_i(mem_alu_result),
-         .mem_rdata_i(mem_rdata_formatted),
+         .mem_rdata_i(mem_rdata_formatted), 
          .pc_plus_4_i(mem_pc_plus_4),
 @@ -578,6 +621,8 @@
  
