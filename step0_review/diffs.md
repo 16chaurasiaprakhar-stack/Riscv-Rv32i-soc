@@ -332,7 +332,7 @@ Pre-fix: 35 lines | Current: 47 lines | +23 / -11 | Total diff lines: 52
  endmodule
 ```
 
-### 6. `rtl/pipe_id_ex.v`
+### 6. `rtl/pipe_id_ex.v` 
 
 Pre-fix: 140 lines | Current: 150 lines | +10 / -0 | Total diff lines: 52
 
