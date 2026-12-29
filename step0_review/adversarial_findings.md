@@ -60,9 +60,9 @@ Trace across cycle $T \to T+1 \to T+2$:
    - During cycle $T+2$, `imem_addr_o = pc_reg = target`, `id_valid = 0`, `ex_valid = 0`. At posedge $T+2 \to T+3$, `u_imem_sram` Port 1 samples `target` and `pipe_if_id` sets `pc_o <= target, valid_o <= 1, hold_valid <= 0`, delivering `mem[target]` cleanly in cycle $T+3$.
 
 ---
- 
-### (b) Wishbone / IF Request Re-Issue Prevention & Bus Stability — **PASS**
 
+### (b) Wishbone / IF Request Re-Issue Prevention & Bus Stability — **PASS**
+ 
 1. **IF Stage (Non-Wishbone Dedicated Port):**
    - `imem_addr_o = pc_reg` (`rtl/rv32i_core.v:318`) drives `u_imem_sram` Port 1 directly (`rtl/rv32i_soc_top.v:187-192`: `.csb1(1'b0), .addr1(imem_addr[9:2])`), **not** the Wishbone bus. During stalls, `pc_reg` holds constant and `pipe_if_id.hold_inst` holds the previously fetched instruction (`rtl/pipe_if_id.v:33-37, 45`).
 2. **LSU / Wishbone Master Blocking While Outstanding:**
