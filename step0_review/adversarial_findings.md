@@ -162,7 +162,7 @@ assign retire_valid_o = wb_valid && !wb_trap_valid;
 7. **MEM/WB flush** (`flush_mem_wb_o`, asserted by `trap_flush_i` or `mem_stall_i` in `rtl/hazard_unit.v:68, 75`): `pipe_mem_wb` (`rtl/pipe_mem_wb.v:61-82`) clears `valid_o <= 1'b0` immediately, forcing `retire_valid_o = 0`.
 
 ---
-
+ 
 ## Sibling Bypass Path Audit (Item 2)
 
 ### Audit of `FWD_MEM` and `regfile` Same-Cycle WB Bypass — **PASS**
