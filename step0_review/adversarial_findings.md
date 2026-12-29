@@ -81,7 +81,7 @@ Trace across cycle $T \to T+1 \to T+2$:
    - If `trap_flush_all` is `0` when `LW`/`SW` starts (`mem_stall = 1`), `hazard_unit` asserts `flush_mem_wb = 1` on that first cycle, forcing `wb_valid <= 0` on every wait cycle until `dmem_ack_i = 1` (or `dmem_err_i = 1`). Thus `trap_flush_all` cannot rise while a Wishbone transaction is pending.
 
 ---
-
+ 
 ### (c) `mem_stall` Freeze vs. Drain, Forwarding Priority & `pipe_id_ex` Stall Capture — **PASS**
  
 #### Which Pipeline Registers Freeze vs. Bubble During `mem_stall`
