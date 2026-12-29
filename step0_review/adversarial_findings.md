@@ -146,7 +146,7 @@ Assume 1-cycle D-SRAM ack (multi-cycle wait simply repeats Cycle 3 with `BUB2` i
 ---
 
 ### (e) `retire_valid_o` Deassertion During Stall & Flush Bubbles — **PASS**
-
+ 
 In `rtl/rv32i_core.v:685` (`diffs.md:785`):
 ```verilog
 assign retire_valid_o = wb_valid && !wb_trap_valid;
