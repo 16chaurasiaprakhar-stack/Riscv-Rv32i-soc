@@ -2,7 +2,7 @@
 
 **Reviewer**: `@adv-reviewer` (independent adversarial pass over `rtl/*.v` and `step0_review/diffs.md`)
 **Scope**: Stall / flush / Wishbone / `mepc` / retirement interactions (items a–e), sibling bypass path audit (Item 2), Wishbone unmapped bus error audit (Item 1), and verification of all RTL fixes against `sim/run_sim.bat` `[1/7]`–`[7/7]`.
- 
+
 ---
 
 ## Executive Summary
@@ -60,7 +60,7 @@ Trace across cycle $T \to T+1 \to T+2$:
    - During cycle $T+2$, `imem_addr_o = pc_reg = target`, `id_valid = 0`, `ex_valid = 0`. At posedge $T+2 \to T+3$, `u_imem_sram` Port 1 samples `target` and `pipe_if_id` sets `pc_o <= target, valid_o <= 1, hold_valid <= 0`, delivering `mem[target]` cleanly in cycle $T+3$.
 
 ---
-
+ 
 ### (b) Wishbone / IF Request Re-Issue Prevention & Bus Stability — **PASS**
 
 1. **IF Stage (Non-Wishbone Dedicated Port):**
