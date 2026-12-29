@@ -2,9 +2,9 @@
 
 **Reviewer**: `@adv-reviewer` (independent adversarial pass over `rtl/*.v` and `step0_review/diffs.md`)
 **Scope**: Stall / flush / Wishbone / `mepc` / retirement interactions (items a–e), sibling bypass path audit (Item 2), Wishbone unmapped bus error audit (Item 1), and verification of all RTL fixes against `sim/run_sim.bat` `[1/7]`–`[7/7]`.
-
----
  
+---
+
 ## Executive Summary
 
 | Item | Topic | Verdict | Key Finding |
