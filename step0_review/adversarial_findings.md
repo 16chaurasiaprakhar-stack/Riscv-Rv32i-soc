@@ -83,7 +83,7 @@ Trace across cycle $T \to T+1 \to T+2$:
 ---
 
 ### (c) `mem_stall` Freeze vs. Drain, Forwarding Priority & `pipe_id_ex` Stall Capture — **PASS**
-
+ 
 #### Which Pipeline Registers Freeze vs. Bubble During `mem_stall`
 From `rtl/hazard_unit.v:69-75` (`diffs.md:460-466`) and the four `pipe_*` modules:
 - **`pc_reg`** (`rtl/rv32i_core.v:313`): **Freezes** (`stall_pc = 1`, `trap_flush_all = 0`).
