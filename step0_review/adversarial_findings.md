@@ -79,7 +79,7 @@ Trace across cycle $T \to T+1 \to T+2$:
    - Although `u_lsu` gates `mem_read_i`/`mem_write_i` with `!trap_flush_all` (`rtl/rv32i_core.v:588-589`; `diffs.md:736-737`), `trap_flush_all` can only be `1` when `wb_valid == 1` (`rtl/rv32i_core.v:272-288`).
    - If `trap_flush_all` is `1` on the cycle `LW`/`SW` enters MEM, the transaction never starts (`wb_cyc=0, wb_stb=0`).
    - If `trap_flush_all` is `0` when `LW`/`SW` starts (`mem_stall = 1`), `hazard_unit` asserts `flush_mem_wb = 1` on that first cycle, forcing `wb_valid <= 0` on every wait cycle until `dmem_ack_i = 1` (or `dmem_err_i = 1`). Thus `trap_flush_all` cannot rise while a Wishbone transaction is pending.
-
+ 
 ---
  
 ### (c) `mem_stall` Freeze vs. Drain, Forwarding Priority & `pipe_id_ex` Stall Capture — **PASS**
