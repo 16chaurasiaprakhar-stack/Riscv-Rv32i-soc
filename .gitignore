@@ -5,7 +5,7 @@ sim/*.log
 sim/traces/
 sim/cov_build/
 sim/cov_data/
-sim/cov_annotated/
+sim/cov_annotated/ 
 sim/.dtc_shim/
 *.vvp
 *.vcd
