@@ -22,7 +22,7 @@ Every RTL module, verification harness, OpenLane configuration, reproduction scr
 - **Hard-Macro Silicon Realism:** Models and integrates two real dual-port **`sky130_sram_1kbyte_1rw1r_32x256_8`** OpenRAM macros (`u_imem_sram` + `u_dmem_sram`), including 1-cycle synchronous fetch skid buffering (`pipe_if_id`), Wishbone B4 bus-error termination, and falling-edge OpenRAM half-cycle timing closure (`46.0 ns` period / `21.74 MHz`, `Est. SS Fmax = 22.17 MHz`).
 - **Closed-Loop Signoff Discipline:** After modifying `regfile.v` (`rf_flat` + `genvar`) and `pipe_{id_ex,ex_mem,mem_wb}.v` in Phase 5 Gate 1 for Yosys `0.64+26` synthesis compatibility, the **entire Phase 1–4 regression** (`7/7` Icarus, `11/11` Spike lockstep, `76/76` RISCOF, `97.20%` Verilator coverage) was re-executed on the final synthesis RTL.
 
----
+--- 
 
 ## 1. Architecture & Memory Map
 
